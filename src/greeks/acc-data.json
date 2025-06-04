@@ -1,0 +1,45 @@
+[
+    {
+        "account": "acc1",
+        "currency": "USD",
+        "balance": 24234234,
+        "pl": 2323,
+        "purchasingPower": 23453,
+        "children": [
+            {
+                "currency": "USD",
+                "balance": 24234234,
+                "pl": 23
+            },
+            {
+                "currency": "DKK",
+                "balance": 24234234,
+                "pl": 23
+            },
+            {
+                "currency": "EUR",
+                "balance": 89034,
+                "pl": 25
+            }
+        ]
+    },
+    {
+        "account": "acc2",
+        "currency": "USD",
+        "balance": 234234,
+        "pl": 323,
+        "purchasingPower": 12253,
+        "children": [
+            {
+                "currency": "USD",
+                "balance": 242334,
+                "pl": 23
+            },
+            {
+                "currency": "EUR",
+                "balance": 894,
+                "pl": 25
+            }
+        ]
+    }
+]

@@ -1,9 +1,7 @@
 export interface DataRow {
   account?: string;
-  date?: Date;
-  symbol?: string;
-  long?: number;
-  short?: number;
-  avg: number;
-  curr?: string;
+  currency?: string;
+  balance?: number;
+  pl?: number;
+  purchasingPower?: number;
 }
