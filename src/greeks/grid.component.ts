@@ -1,25 +1,16 @@
-import { ChangeDetectionStrategy, ChangeDetectorRef, Component, inject, OnInit } from '@angular/core';
-import { AgGridAngular, } from "ag-grid-angular";
+import { ChangeDetectionStrategy, Component } from '@angular/core';
+import { AgGridAngular } from "ag-grid-angular";
 
 import {
-    ClientSideRowModelModule,
     ColDef,
     ModuleRegistry,
-    NumberEditorModule,
-    NumberFilterModule,
-    TextEditorModule,
-    TextFilterModule,
     themeAlpine,
     colorSchemeDark,
     ValidationModule,
-    IAggFunc,
     GridReadyEvent,
-    IsServerSideGroupOpenByDefaultParams,
     IsServerSideGroup,
     GetServerSideGroupKey,
     RowModelType,
-    ICellRendererParams,
-    IServerSideGetRowsRequest,
     GridApi
 } from 'ag-grid-community';
 import {
@@ -32,10 +23,9 @@ import {
 } from 'ag-grid-enterprise';
 import { FormsModule } from '@angular/forms';
 import { CommonModule } from '@angular/common';
+
 import { DataRow } from './data-row';
-import { HttpClient } from '@angular/common/http';
-import { createServerSideDatasource } from './server-side-datasource';
-import { createFakeServer } from './fake-server';
+import { FakeServerSideDatasource } from './fake-server-side-datasource';
 
 ModuleRegistry.registerModules([
     ColumnsToolPanelModule,
@@ -59,6 +49,7 @@ ModuleRegistry.registerModules([
 })
 export class GridComponent {
     public theme = themeAlpine.withPart(colorSchemeDark);
+
     public columnDefs: ColDef<DataRow>[] = [
         { field: "account", rowGroup: true, hide: true },
         { field: "currency" },
@@ -69,41 +60,38 @@ export class GridComponent {
 
     private gridApi!: GridApi;
 
-    defaultColDef: ColDef<DataRow> = {
+    public defaultColDef: ColDef<DataRow> = {
         width: 235,
         flex: 1,
         sortable: false,
     };
 
-    autoGroupColumnDef: ColDef = {
+    public autoGroupColumnDef: ColDef = {
         field: "account",
         headerName: "Account",
     };
-    rowModelType: RowModelType = "serverSide";
-    cacheBlockSize = 10;
-    isServerSideGroup: IsServerSideGroup = (dataItem: DataRow) => {
+
+    public rowModelType: RowModelType = "serverSide";
+
+    public cacheBlockSize = 10;
+
+    public isServerSideGroup: IsServerSideGroup = (dataItem: DataRow) => {
         // indicate if node is a group
         return dataItem.account != null;
     };
 
-    getServerSideGroupKey: GetServerSideGroupKey = (dataItem: any) => {
+    public getServerSideGroupKey: GetServerSideGroupKey = (dataItem: any) => {
         // specify which group key to use
         return dataItem.account;
     };
 
-    rowData!: any[];
-
-    constructor(private http: HttpClient) { }
-
-    refreshCache(route: string[]) {
+    public refreshCache(route: string[]) {
         this.gridApi.refreshServerSide({ route: route, purge: true });
     }
 
-    onGridReady(params: GridReadyEvent) {
+    public onGridReady(params: GridReadyEvent) {
         this.gridApi = params.api;
-
-        const fakeServer = createFakeServer();
-        const datasource = createServerSideDatasource(fakeServer);
+        const datasource = new FakeServerSideDatasource();
         params.api!.setGridOption("serverSideDatasource", datasource);
     }
 }
