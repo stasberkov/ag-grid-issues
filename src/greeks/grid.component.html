@@ -1,0 +1,16 @@
+<ag-grid-angular
+  [theme]="theme"
+  style="height: 800px"
+  [maxBlocksInCache]="2"
+  [columnDefs]="columnDefs"
+  [defaultColDef]="defaultColDef"
+  [autoGroupColumnDef]="autoGroupColumnDef"
+  [rowModelType]="rowModelType"
+  [treeData]="true"
+  [cacheBlockSize]="cacheBlockSize"
+  [isServerSideGroupOpenByDefault]="isServerSideGroupOpenByDefault"
+  [isServerSideGroup]="isServerSideGroup"
+  [getServerSideGroupKey]="getServerSideGroupKey"
+  [rowData]="rowData"
+  (gridReady)="onGridReady($event)"
+/>
