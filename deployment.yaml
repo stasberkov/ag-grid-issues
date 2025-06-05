@@ -1,23 +1,23 @@
 apiVersion: apps/v1
 kind: Deployment
 metadata:
-  name: sberkov-spark-demo
+  name: sberkov-tree-view
   namespace: dev-sandbox
   labels:
-    app: sberkov-spark-demo
+    app: sberkov-tree-view
 spec:
   replicas: 1
   selector:
     matchLabels:
-      app: sberkov-spark-demo
+      app: sberkov-tree-view
   template:
     metadata:
       labels:
-        app: sberkov-spark-demo
+        app: sberkov-tree-view
     spec:
       containers:
-        - name: sberkov-spark-demo
-          image: docker.at.cqg/sberkov/spark-demo:latest
+        - name: sberkov-tree-view
+          image: docker.at.cqg/sberkov/tree-view:latest
           imagePullPolicy: Always
           ports:
             - containerPort: 80
@@ -46,7 +46,7 @@ spec:
 apiVersion: v1
 kind: Service
 metadata:
-  name: sberkov-spark-demo
+  name: sberkov-tree-view
   namespace: dev-sandbox
 spec:
   ipFamilies:
@@ -58,30 +58,30 @@ spec:
       protocol: TCP
       targetPort: 80
   selector:
-    app: sberkov-spark-demo
+    app: sberkov-tree-view
 ---
 apiVersion: networking.k8s.io/v1
 kind: Ingress
 metadata:
-  name: sberkov-spark-demo
+  name: sberkov-tree-view
   namespace: dev-sandbox
   annotations:
     nginx.ingress.kubernetes.io/proxy-body-size: 100m
   labels:
-    app: sberkov-spark-demo
+    app: sberkov-tree-view
 spec:
   ingressClassName: nginx
   tls:
     - hosts:
-        - sberkov-spark-demo.rke4.dev.cqg
+        - sberkov-tree-view.rke4.dev.cqg
       secretName: wpfe-wildcard-tls
   rules:
-    - host: sberkov-spark-demo.rke4.dev.cqg
+    - host: sberkov-tree-view.rke4.dev.cqg
       http:
         paths:
           - backend:
               service:
-                name: sberkov-spark-demo
+                name: sberkov-tree-view
                 port:
                   number: 80
             path: /

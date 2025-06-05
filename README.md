@@ -1,4 +1,4 @@
-# SparkDemo
+# AG-Grid Tree View Demo
 
 This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 19.1.5.
 
@@ -60,16 +60,16 @@ For more information on using the Angular CLI, including detailed command refere
 
 ## Build
 ```
-docker build -t docker.at.cqg/sberkov/spark-demo .
+docker build -t docker.at.cqg/sberkov/tree-view .
 ```
 
 ## Run
 
 ```
-docker run -d -p 8012:80 docker.at.cqg/sberkov/spark-demo
+docker run -d -p 8012:80 docker.at.cqg/sberkov/tree-view
 ```
 
 ## Push
 ```
-docker push docker.at.cqg/sberkov/spark-demo  
+docker push docker.at.cqg/sberkov/tree-view  
 ```
