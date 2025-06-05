@@ -2,8 +2,12 @@ import { IServerSideDatasource, IServerSideGetRowsParams, IServerSideGetRowsRequ
 import { DataRow } from './data-row';
 
 import accData from "./acc-data.json";
+import { Subject } from 'rxjs';
 
 export class FakeServerSideDatasource implements IServerSideDatasource {
+    private readonly rowsProvidedSubject = new Subject<void>();
+    public readonly rowsProvided = this.rowsProvidedSubject.asObservable();
+
     public getRows(params: IServerSideGetRowsParams) {
         console.log("getRows: request = ", params.request);
         const request = params.request;
@@ -19,6 +23,7 @@ export class FakeServerSideDatasource implements IServerSideDatasource {
         console.log("getRows: result = ", result);
         setTimeout(() => {
             params.success(result);
+            this.rowsProvidedSubject.next();
         }, 500);
     }
 
@@ -84,7 +89,7 @@ export class FakeServerSideDatasource implements IServerSideDatasource {
             for (const [colId, filterCondition] of Object.entries(request.filterModel!)) {
                 const field = colId as keyof DataRow;
                 const value = row[field];
-                
+
                 if (!this.passesFilter(value, filterCondition)) {
                     return false;
                 }
@@ -97,7 +102,7 @@ export class FakeServerSideDatasource implements IServerSideDatasource {
         if (!filterCondition) return true;
 
         const filterType = filterCondition.filterType || filterCondition.type;
-        
+
         switch (filterType) {
             case 'text':
                 return this.passesTextFilter(value, filterCondition);
@@ -145,7 +150,7 @@ export class FakeServerSideDatasource implements IServerSideDatasource {
     private passesNumberFilter(value: any, filterCondition: any): boolean {
         const numValue = Number(value);
         const filterValue = Number(filterCondition.filter);
-        
+
         if (isNaN(numValue) || isNaN(filterValue)) {
             return true;
         }

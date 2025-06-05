@@ -100,6 +100,10 @@ export class GridComponent {
     public onGridReady(params: GridReadyEvent) {
         this.gridApi = params.api;
         const datasource = new FakeServerSideDatasource();
+        datasource.rowsProvided.subscribe(() => {
+            const cache = this.gridApi.getCacheBlockState();
+            console.log("cache = ", cache);
+        });
         params.api!.setGridOption("serverSideDatasource", datasource);
     }
 }
