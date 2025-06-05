@@ -41,5 +41,1444 @@
                 "pl": 25
             }
         ]
+    },
+    {
+        "account": "acc3",
+        "currency": "GBP",
+        "balance": 1567890,
+        "pl": 1456,
+        "purchasingPower": 15678,
+        "children": [
+            {
+                "currency": "GBP",
+                "balance": 1200000,
+                "pl": 1200
+            },
+            {
+                "currency": "USD",
+                "balance": 345000,
+                "pl": 256
+            },
+            {
+                "currency": "JPY",
+                "balance": 22890,
+                "pl": 0
+            }
+        ]
+    },
+    {
+        "account": "acc4",
+        "currency": "EUR",
+        "balance": 3456789,
+        "pl": -234,
+        "purchasingPower": 34567,
+        "children": [
+            {
+                "currency": "EUR",
+                "balance": 2800000,
+                "pl": -150
+            },
+            {
+                "currency": "CHF",
+                "balance": 456789,
+                "pl": -84
+            },
+            {
+                "currency": "SEK",
+                "balance": 200000,
+                "pl": 0
+            }
+        ]
+    },
+    {
+        "account": "acc5",
+        "currency": "CAD",
+        "balance": 987654,
+        "pl": 789,
+        "purchasingPower": 9876,
+        "children": [
+            {
+                "currency": "CAD",
+                "balance": 750000,
+                "pl": 650
+            },
+            {
+                "currency": "USD",
+                "balance": 187654,
+                "pl": 139
+            },
+            {
+                "currency": "NOK",
+                "balance": 50000,
+                "pl": 0
+            },
+            {
+                "currency": "EUR",
+                "balance": 45000,
+                "pl": 45
+            },
+            {
+                "currency": "GBP",
+                "balance": 32000,
+                "pl": 32
+            },
+            {
+                "currency": "JPY",
+                "balance": 5600000,
+                "pl": 560
+            },
+            {
+                "currency": "CHF",
+                "balance": 42000,
+                "pl": 42
+            },
+            {
+                "currency": "AUD",
+                "balance": 67000,
+                "pl": 67
+            },
+            {
+                "currency": "NZD",
+                "balance": 71000,
+                "pl": 71
+            },
+            {
+                "currency": "SEK",
+                "balance": 485000,
+                "pl": 48
+            },
+            {
+                "currency": "DKK",
+                "balance": 315000,
+                "pl": 31
+            },
+            {
+                "currency": "SGD",
+                "balance": 68000,
+                "pl": 68
+            },
+            {
+                "currency": "HKD",
+                "balance": 390000,
+                "pl": 39
+            },
+            {
+                "currency": "KRW",
+                "balance": 59800000,
+                "pl": 598
+            },
+            {
+                "currency": "CNY",
+                "balance": 345000,
+                "pl": 34
+            },
+            {
+                "currency": "TWD",
+                "balance": 1540000,
+                "pl": 154
+            },
+            {
+                "currency": "MXN",
+                "balance": 1020000,
+                "pl": 102
+            },
+            {
+                "currency": "BRL",
+                "balance": 267000,
+                "pl": 26
+            },
+            {
+                "currency": "INR",
+                "balance": 4200000,
+                "pl": 420
+            },
+            {
+                "currency": "RUB",
+                "balance": 3750000,
+                "pl": 375
+            },
+            {
+                "currency": "ZAR",
+                "balance": 890000,
+                "pl": 89
+            },
+            {
+                "currency": "THB",
+                "balance": 1680000,
+                "pl": 168
+            },
+            {
+                "currency": "PLN",
+                "balance": 195000,
+                "pl": 19
+            }
+        ]
+    },
+    {
+        "account": "acc6",
+        "currency": "AUD",
+        "balance": 2345678,
+        "pl": 2345,
+        "purchasingPower": 23456,
+        "children": [
+            {
+                "currency": "AUD",
+                "balance": 1800000,
+                "pl": 1800
+            },
+            {
+                "currency": "NZD",
+                "balance": 345678,
+                "pl": 345
+            },
+            {
+                "currency": "SGD",
+                "balance": 200000,
+                "pl": 200
+            }
+        ]
+    },
+    {
+        "account": "acc7",
+        "currency": "JPY",
+        "balance": 123456789,
+        "pl": -12345,
+        "purchasingPower": 1234567,
+        "children": [
+            {
+                "currency": "JPY",
+                "balance": 100000000,
+                "pl": -10000
+            },
+            {
+                "currency": "KRW",
+                "balance": 23456789,
+                "pl": -2345
+            },
+            {
+                "currency": "CNY",
+                "balance": 0,
+                "pl": 0
+            }
+        ]
+    },
+    {
+        "account": "acc8",
+        "currency": "CHF",
+        "balance": 5432109,
+        "pl": 543,
+        "purchasingPower": 54321,
+        "children": [
+            {
+                "currency": "CHF",
+                "balance": 4000000,
+                "pl": 400
+            },
+            {
+                "currency": "EUR",
+                "balance": 1232109,
+                "pl": 123
+            },
+            {
+                "currency": "PLN",
+                "balance": 200000,
+                "pl": 20
+            }
+        ]
+    },
+    {
+        "account": "acc9",
+        "currency": "BRL",
+        "balance": 8765432,
+        "pl": 876,
+        "purchasingPower": 87654,
+        "children": [
+            {
+                "currency": "BRL",
+                "balance": 7000000,
+                "pl": 700
+            },
+            {
+                "currency": "USD",
+                "balance": 1565432,
+                "pl": 156
+            },
+            {
+                "currency": "ARS",
+                "balance": 200000,
+                "pl": 20
+            }
+        ]
+    },
+    {
+        "account": "acc10",
+        "currency": "INR",
+        "balance": 45678901,
+        "pl": 4567,
+        "purchasingPower": 456789,
+        "children": [
+            {
+                "currency": "INR",
+                "balance": 40000000,
+                "pl": 4000
+            },
+            {
+                "currency": "USD",
+                "balance": 5178901,
+                "pl": 517
+            },
+            {
+                "currency": "GBP",
+                "balance": 500000,
+                "pl": 50
+            }
+        ]
+    },
+    {
+        "account": "acc11",
+        "currency": "RUB",
+        "balance": 234567890,
+        "pl": -23456,
+        "purchasingPower": 2345678,
+        "children": [
+            {
+                "currency": "RUB",
+                "balance": 200000000,
+                "pl": -20000
+            },
+            {
+                "currency": "EUR",
+                "balance": 34567890,
+                "pl": -3456
+            }
+        ]
+    },
+    {
+        "account": "acc12",
+        "currency": "MXN",
+        "balance": 12345678,
+        "pl": 1234,
+        "purchasingPower": 123456,
+        "children": [
+            {
+                "currency": "MXN",
+                "balance": 10000000,
+                "pl": 1000
+            },
+            {
+                "currency": "USD",
+                "balance": 2145678,
+                "pl": 214
+            },
+            {
+                "currency": "CAD",
+                "balance": 200000,
+                "pl": 20
+            }
+        ]
+    },
+    {
+        "account": "acc13",
+        "currency": "ZAR",
+        "balance": 98765432,
+        "pl": 9876,
+        "purchasingPower": 987654,
+        "children": [
+            {
+                "currency": "ZAR",
+                "balance": 80000000,
+                "pl": 8000
+            },
+            {
+                "currency": "USD",
+                "balance": 17765432,
+                "pl": 1776
+            },
+            {
+                "currency": "GBP",
+                "balance": 1000000,
+                "pl": 100
+            }
+        ]
+    },
+    {
+        "account": "acc14",
+        "currency": "THB",
+        "balance": 567890123,
+        "pl": 56789,
+        "purchasingPower": 5678901,
+        "children": [
+            {
+                "currency": "THB",
+                "balance": 500000000,
+                "pl": 50000
+            },
+            {
+                "currency": "USD",
+                "balance": 60890123,
+                "pl": 6089
+            },
+            {
+                "currency": "EUR",
+                "balance": 7000000,
+                "pl": 700
+            }
+        ]
+    },
+    {
+        "account": "acc15",
+        "currency": "TRY",
+        "balance": 876543210,
+        "pl": -87654,
+        "purchasingPower": 8765432,
+        "children": [
+            {
+                "currency": "TRY",
+                "balance": 800000000,
+                "pl": -80000
+            },
+            {
+                "currency": "EUR",
+                "balance": 70543210,
+                "pl": -7054
+            },
+            {
+                "currency": "USD",
+                "balance": 6000000,
+                "pl": -600
+            }
+        ]
+    },
+    {
+        "account": "acc16",
+        "currency": "HKD",
+        "balance": 345678901,
+        "pl": 34567,
+        "purchasingPower": 3456789,
+        "children": [
+            {
+                "currency": "HKD",
+                "balance": 300000000,
+                "pl": 30000
+            },
+            {
+                "currency": "USD",
+                "balance": 40678901,
+                "pl": 4067
+            },
+            {
+                "currency": "CNY",
+                "balance": 5000000,
+                "pl": 500
+            }
+        ]
+    },
+    {
+        "account": "acc17",
+        "currency": "ILS",
+        "balance": 65432109,
+        "pl": 6543,
+        "purchasingPower": 654321,
+        "children": [
+            {
+                "currency": "ILS",
+                "balance": 55000000,
+                "pl": 5500
+            },
+            {
+                "currency": "USD",
+                "balance": 9432109,
+                "pl": 943
+            },
+            {
+                "currency": "EUR",
+                "balance": 1000000,
+                "pl": 100
+            }
+        ]
+    },
+    {
+        "account": "acc18",
+        "currency": "HUF",
+        "balance": 4567890123,
+        "pl": 456789,
+        "purchasingPower": 45678901,
+        "children": [
+            {
+                "currency": "HUF",
+                "balance": 4000000000,
+                "pl": 400000
+            },
+            {
+                "currency": "EUR",
+                "balance": 500890123,
+                "pl": 50089
+            },
+            {
+                "currency": "USD",
+                "balance": 67000000,
+                "pl": 6700
+            }
+        ]
+    },
+    {
+        "account": "acc19",
+        "currency": "CZK",
+        "balance": 1234567890,
+        "pl": 123456,
+        "purchasingPower": 12345678,
+        "children": [
+            {
+                "currency": "CZK",
+                "balance": 1100000000,
+                "pl": 110000
+            },
+            {
+                "currency": "EUR",
+                "balance": 124567890,
+                "pl": 12456
+            },
+            {
+                "currency": "USD",
+                "balance": 10000000,
+                "pl": 1000
+            }
+        ]
+    },
+    {
+        "account": "acc20",
+        "currency": "RON",
+        "balance": 876543210,
+        "pl": 87654,
+        "purchasingPower": 8765432,
+        "children": [
+            {
+                "currency": "RON",
+                "balance": 750000000,
+                "pl": 75000
+            },
+            {
+                "currency": "EUR",
+                "balance": 116543210,
+                "pl": 11654
+            },
+            {
+                "currency": "USD",
+                "balance": 10000000,
+                "pl": 1000
+            }
+        ]
+    },
+    {
+        "account": "acc21",
+        "currency": "BGN",
+        "balance": 23456789,
+        "pl": 2345,
+        "purchasingPower": 234567,
+        "children": [
+            {
+                "currency": "BGN",
+                "balance": 20000000,
+                "pl": 2000
+            },
+            {
+                "currency": "EUR",
+                "balance": 3156789,
+                "pl": 315
+            },
+            {
+                "currency": "USD",
+                "balance": 300000,
+                "pl": 30
+            }
+        ]
+    },
+    {
+        "account": "acc22",
+        "currency": "HRK",
+        "balance": 45678901,
+        "pl": 4567,
+        "purchasingPower": 456789,
+        "children": [
+            {
+                "currency": "HRK",
+                "balance": 40000000,
+                "pl": 4000
+            },
+            {
+                "currency": "EUR",
+                "balance": 5178901,
+                "pl": 517
+            },
+            {
+                "currency": "USD",
+                "balance": 500000,
+                "pl": 50
+            }
+        ]
+    },
+    {
+        "account": "acc23",
+        "currency": "ISK",
+        "balance": 876543210,
+        "pl": 87654,
+        "purchasingPower": 8765432,
+        "children": [
+            {
+                "currency": "ISK",
+                "balance": 800000000,
+                "pl": 80000
+            },
+            {
+                "currency": "EUR",
+                "balance": 70543210,
+                "pl": 7054
+            },
+            {
+                "currency": "USD",
+                "balance": 6000000,
+                "pl": 600
+            }
+        ]
+    },
+    {
+        "account": "acc24",
+        "currency": "EGP",
+        "balance": 234567890,
+        "pl": 23456,
+        "purchasingPower": 2345678,
+        "children": [
+            {
+                "currency": "EGP",
+                "balance": 210000000,
+                "pl": 21000
+            },
+            {
+                "currency": "USD",
+                "balance": 21567890,
+                "pl": 2156
+            },
+            {
+                "currency": "EUR",
+                "balance": 3000000,
+                "pl": 300
+            }
+        ]
+    },
+    {
+        "account": "acc25",
+        "currency": "AED",
+        "balance": 12345678,
+        "pl": 1234,
+        "purchasingPower": 123456,
+        "children": [
+            {
+                "currency": "AED",
+                "balance": 11000000,
+                "pl": 1100
+            },
+            {
+                "currency": "USD",
+                "balance": 1145678,
+                "pl": 114
+            },
+            {
+                "currency": "EUR",
+                "balance": 200000,
+                "pl": 20
+            }
+        ]
+    },
+    {
+        "account": "acc26",
+        "currency": "SAR",
+        "balance": 54321098,
+        "pl": 5432,
+        "purchasingPower": 543210,
+        "children": [
+            {
+                "currency": "SAR",
+                "balance": 50000000,
+                "pl": 5000
+            },
+            {
+                "currency": "USD",
+                "balance": 4121098,
+                "pl": 412
+            },
+            {
+                "currency": "EUR",
+                "balance": 200000,
+                "pl": 20
+            }
+        ]
+    },
+    {
+        "account": "acc27",
+        "currency": "QAR",
+        "balance": 98765432,
+        "pl": 9876,
+        "purchasingPower": 987654,
+        "children": [
+            {
+                "currency": "QAR",
+                "balance": 90000000,
+                "pl": 9000
+            },
+            {
+                "currency": "USD",
+                "balance": 8265432,
+                "pl": 826
+            },
+            {
+                "currency": "EUR",
+                "balance": 500000,
+                "pl": 50
+            }
+        ]
+    },
+    {
+        "account": "acc28",
+        "currency": "KWD",
+        "balance": 7654321,
+        "pl": 765,
+        "purchasingPower": 76543,
+        "children": [
+            {
+                "currency": "KWD",
+                "balance": 7000000,
+                "pl": 700
+            },
+            {
+                "currency": "USD",
+                "balance": 554321,
+                "pl": 55
+            },
+            {
+                "currency": "EUR",
+                "balance": 100000,
+                "pl": 10
+            }
+        ]
+    },
+    {
+        "account": "acc29",
+        "currency": "BHD",
+        "balance": 3456789,
+        "pl": 345,
+        "purchasingPower": 34567,
+        "children": [
+            {
+                "currency": "BHD",
+                "balance": 3200000,
+                "pl": 320
+            },
+            {
+                "currency": "USD",
+                "balance": 226789,
+                "pl": 22
+            },
+            {
+                "currency": "EUR",
+                "balance": 30000,
+                "pl": 3
+            }
+        ]
+    },
+    {
+        "account": "acc30",
+        "currency": "OMR",
+        "balance": 6543210,
+        "pl": 654,
+        "purchasingPower": 65432,
+        "children": [
+            {
+                "currency": "OMR",
+                "balance": 6000000,
+                "pl": 600
+            },
+            {
+                "currency": "USD",
+                "balance": 443210,
+                "pl": 44
+            },
+            {
+                "currency": "EUR",
+                "balance": 100000,
+                "pl": 10
+            }
+        ]
+    },
+    {
+        "account": "acc31",
+        "currency": "LBP",
+        "balance": 9876543210,
+        "pl": 987654,
+        "purchasingPower": 98765432,
+        "children": [
+            {
+                "currency": "LBP",
+                "balance": 9000000000,
+                "pl": 900000
+            },
+            {
+                "currency": "USD",
+                "balance": 776543210,
+                "pl": 77654
+            },
+            {
+                "currency": "EUR",
+                "balance": 100000000,
+                "pl": 10000
+            }
+        ]
+    },
+    {
+        "account": "acc32",
+        "currency": "JOD",
+        "balance": 4567890,
+        "pl": 456,
+        "purchasingPower": 45678,
+        "children": [
+            {
+                "currency": "JOD",
+                "balance": 4200000,
+                "pl": 420
+            },
+            {
+                "currency": "USD",
+                "balance": 317890,
+                "pl": 31
+            },
+            {
+                "currency": "EUR",
+                "balance": 50000,
+                "pl": 5
+            }
+        ]
+    },
+    {
+        "account": "acc33",
+        "currency": "VND",
+        "balance": 12345678901234,
+        "pl": 1234567890,
+        "purchasingPower": 123456789012,
+        "children": [
+            {
+                "currency": "VND",
+                "balance": 11000000000000,
+                "pl": 1100000000
+            },
+            {
+                "currency": "USD",
+                "balance": 1245678901234,
+                "pl": 124567890
+            },
+            {
+                "currency": "EUR",
+                "balance": 100000000000,
+                "pl": 10000000
+            }
+        ]
+    },
+    {
+        "account": "acc34",
+        "currency": "PHP",
+        "balance": 567890123456,
+        "pl": 56789012,
+        "purchasingPower": 5678901234,
+        "children": [
+            {
+                "currency": "PHP",
+                "balance": 520000000000,
+                "pl": 52000000
+            },
+            {
+                "currency": "USD",
+                "balance": 42890123456,
+                "pl": 4289012
+            },
+            {
+                "currency": "EUR",
+                "balance": 5000000000,
+                "pl": 500000
+            }
+        ]
+    },
+    {
+        "account": "acc35",
+        "currency": "IDR",
+        "balance": 98765432109876,
+        "pl": 9876543210,
+        "purchasingPower": 987654321098,
+        "children": [
+            {
+                "currency": "IDR",
+                "balance": 90000000000000,
+                "pl": 9000000000
+            },
+            {
+                "currency": "USD",
+                "balance": 8265432109876,
+                "pl": 826543210
+            },
+            {
+                "currency": "SGD",
+                "balance": 500000000000,
+                "pl": 50000000
+            }
+        ]
+    },
+    {
+        "account": "acc36",
+        "currency": "MYR",
+        "balance": 234567890,
+        "pl": 23456789,
+        "purchasingPower": 234567890,
+        "children": [
+            {
+                "currency": "MYR",
+                "balance": 210000000,
+                "pl": 21000000
+            },
+            {
+                "currency": "USD",
+                "balance": 21567890,
+                "pl": 2156789
+            },
+            {
+                "currency": "SGD",
+                "balance": 3000000,
+                "pl": 300000
+            }
+        ]
+    },
+    {
+        "account": "acc37",
+        "currency": "TWD",
+        "balance": 876543210,
+        "pl": 87654321,
+        "purchasingPower": 876543210,
+        "children": [
+            {
+                "currency": "TWD",
+                "balance": 800000000,
+                "pl": 80000000
+            },
+            {
+                "currency": "USD",
+                "balance": 70543210,
+                "pl": 7054321
+            },
+            {
+                "currency": "JPY",
+                "balance": 6000000,
+                "pl": 600000
+            }
+        ]
+    },
+    {
+        "account": "acc38",
+        "currency": "PKR",
+        "balance": 45678901234,
+        "pl": 4567890123,
+        "purchasingPower": 45678901234,
+        "children": [
+            {
+                "currency": "PKR",
+                "balance": 42000000000,
+                "pl": 4200000000
+            },
+            {
+                "currency": "USD",
+                "balance": 3378901234,
+                "pl": 337890123
+            },
+            {
+                "currency": "EUR",
+                "balance": 300000000,
+                "pl": 30000000
+            }
+        ]
+    },
+    {
+        "account": "acc39",
+        "currency": "BDT",
+        "balance": 567890123456,
+        "pl": 56789012345,
+        "purchasingPower": 567890123456,
+        "children": [
+            {
+                "currency": "BDT",
+                "balance": 520000000000,
+                "pl": 52000000000
+            },
+            {
+                "currency": "USD",
+                "balance": 42890123456,
+                "pl": 4289012345
+            },
+            {
+                "currency": "EUR",
+                "balance": 5000000000,
+                "pl": 500000000
+            }
+        ]
+    },
+    {
+        "account": "acc40",
+        "currency": "LKR",
+        "balance": 12345678901,
+        "pl": 1234567890,
+        "purchasingPower": 12345678901,
+        "children": [
+            {
+                "currency": "LKR",
+                "balance": 11000000000,
+                "pl": 1100000000
+            },
+            {
+                "currency": "USD",
+                "balance": 1145678901,
+                "pl": 114567890
+            },
+            {
+                "currency": "EUR",
+                "balance": 200000000,
+                "pl": 20000000
+            }
+        ]
+    },
+    {
+        "account": "acc41",
+        "currency": "NPR",
+        "balance": 98765432109,
+        "pl": 9876543210,
+        "purchasingPower": 98765432109,
+        "children": [
+            {
+                "currency": "NPR",
+                "balance": 90000000000,
+                "pl": 9000000000
+            },
+            {
+                "currency": "USD",
+                "balance": 8265432109,
+                "pl": 826543210
+            },
+            {
+                "currency": "INR",
+                "balance": 500000000,
+                "pl": 50000000
+            }
+        ]
+    },
+    {
+        "account": "acc42",
+        "currency": "MMK",
+        "balance": 234567890123,
+        "pl": 23456789012,
+        "purchasingPower": 234567890123,
+        "children": [
+            {
+                "currency": "MMK",
+                "balance": 210000000000,
+                "pl": 21000000000
+            },
+            {
+                "currency": "USD",
+                "balance": 21567890123,
+                "pl": 2156789012
+            },
+            {
+                "currency": "THB",
+                "balance": 3000000000,
+                "pl": 300000000
+            }
+        ]
+    },
+    {
+        "account": "acc43",
+        "currency": "KHR",
+        "balance": 876543210987,
+        "pl": 87654321098,
+        "purchasingPower": 876543210987,
+        "children": [
+            {
+                "currency": "KHR",
+                "balance": 800000000000,
+                "pl": 80000000000
+            },
+            {
+                "currency": "USD",
+                "balance": 70543210987,
+                "pl": 7054321098
+            },
+            {
+                "currency": "THB",
+                "balance": 6000000000,
+                "pl": 600000000
+            }
+        ]
+    },
+    {
+        "account": "acc44",
+        "currency": "LAK",
+        "balance": 45678901234567,
+        "pl": 4567890123456,
+        "purchasingPower": 45678901234567,
+        "children": [
+            {
+                "currency": "LAK",
+                "balance": 42000000000000,
+                "pl": 4200000000000
+            },
+            {
+                "currency": "USD",
+                "balance": 3378901234567,
+                "pl": 337890123456
+            },
+            {
+                "currency": "THB",
+                "balance": 300000000000,
+                "pl": 30000000000
+            }
+        ]
+    },
+    {
+        "account": "acc45",
+        "currency": "KZT",
+        "balance": 567890123456,
+        "pl": 56789012345,
+        "purchasingPower": 567890123456,
+        "children": [
+            {
+                "currency": "KZT",
+                "balance": 520000000000,
+                "pl": 52000000000
+            },
+            {
+                "currency": "USD",
+                "balance": 42890123456,
+                "pl": 4289012345
+            },
+            {
+                "currency": "RUB",
+                "balance": 5000000000,
+                "pl": 500000000
+            }
+        ]
+    },
+    {
+        "account": "acc46",
+        "currency": "UZS",
+        "balance": 98765432109876,
+        "pl": 9876543210987,
+        "purchasingPower": 98765432109876,
+        "children": [
+            {
+                "currency": "UZS",
+                "balance": 90000000000000,
+                "pl": 9000000000000
+            },
+            {
+                "currency": "USD",
+                "balance": 8265432109876,
+                "pl": 826543210987
+            },
+            {
+                "currency": "RUB",
+                "balance": 500000000000,
+                "pl": 50000000000
+            }
+        ]
+    },
+    {
+        "account": "acc47",
+        "currency": "GEL",
+        "balance": 12345678,
+        "pl": 1234567,
+        "purchasingPower": 12345678,
+        "children": [
+            {
+                "currency": "GEL",
+                "balance": 11000000,
+                "pl": 1100000
+            },
+            {
+                "currency": "USD",
+                "balance": 1145678,
+                "pl": 114567
+            },
+            {
+                "currency": "EUR",
+                "balance": 200000,
+                "pl": 20000
+            }
+        ]
+    },
+    {
+        "account": "acc48",
+        "currency": "AMD",
+        "balance": 234567890,
+        "pl": 23456789,
+        "purchasingPower": 234567890,
+        "children": [
+            {
+                "currency": "AMD",
+                "balance": 210000000,
+                "pl": 21000000
+            },
+            {
+                "currency": "USD",
+                "balance": 21567890,
+                "pl": 2156789
+            },
+            {
+                "currency": "RUB",
+                "balance": 3000000,
+                "pl": 300000
+            }
+        ]
+    },
+    {
+        "account": "acc49",
+        "currency": "AZN",
+        "balance": 87654321,
+        "pl": 8765432,
+        "purchasingPower": 87654321,
+        "children": [
+            {
+                "currency": "AZN",
+                "balance": 80000000,
+                "pl": 8000000
+            },
+            {
+                "currency": "USD",
+                "balance": 7154321,
+                "pl": 715432
+            },
+            {
+                "currency": "EUR",
+                "balance": 500000,
+                "pl": 50000
+            }
+        ]
+    },
+    {
+        "account": "acc50",
+        "currency": "TMT",
+        "balance": 45678901,
+        "pl": 4567890,
+        "purchasingPower": 45678901,
+        "children": [
+            {
+                "currency": "TMT",
+                "balance": 42000000,
+                "pl": 4200000
+            },
+            {
+                "currency": "USD",
+                "balance": 3378901,
+                "pl": 337890
+            },
+            {
+                "currency": "EUR",
+                "balance": 300000,
+                "pl": 30000
+            }
+        ]
+    },
+    {
+        "account": "acc51",
+        "currency": "KGS",
+        "balance": 567890123,
+        "pl": 56789012,
+        "purchasingPower": 567890123,
+        "children": [
+            {
+                "currency": "KGS",
+                "balance": 520000000,
+                "pl": 52000000
+            },
+            {
+                "currency": "USD",
+                "balance": 42890123,
+                "pl": 4289012
+            },
+            {
+                "currency": "RUB",
+                "balance": 5000000,
+                "pl": 500000
+            }
+        ]
+    },
+    {
+        "account": "acc52",
+        "currency": "TJS",
+        "balance": 98765432,
+        "pl": 9876543,
+        "purchasingPower": 98765432,
+        "children": [
+            {
+                "currency": "TJS",
+                "balance": 90000000,
+                "pl": 9000000
+            },
+            {
+                "currency": "USD",
+                "balance": 8265432,
+                "pl": 826543
+            },
+            {
+                "currency": "RUB",
+                "balance": 500000,
+                "pl": 50000
+            }
+        ]
+    },
+    {
+        "account": "acc53",
+        "currency": "MDL",
+        "balance": 23456789,
+        "pl": 2345678,
+        "purchasingPower": 23456789,
+        "children": [
+            {
+                "currency": "MDL",
+                "balance": 21000000,
+                "pl": 2100000
+            },
+            {
+                "currency": "USD",
+                "balance": 2156789,
+                "pl": 215678
+            },
+            {
+                "currency": "EUR",
+                "balance": 300000,
+                "pl": 30000
+            }
+        ]
+    },
+    {
+        "account": "acc54",
+        "currency": "UAH",
+        "balance": 876543210,
+        "pl": 87654321,
+        "purchasingPower": 876543210,
+        "children": [
+            {
+                "currency": "UAH",
+                "balance": 800000000,
+                "pl": 80000000
+            },
+            {
+                "currency": "USD",
+                "balance": 70543210,
+                "pl": 7054321
+            },
+            {
+                "currency": "EUR",
+                "balance": 6000000,
+                "pl": 600000
+            }
+        ]
+    },
+    {
+        "account": "acc55",
+        "currency": "BYN",
+        "balance": 45678901,
+        "pl": 4567890,
+        "purchasingPower": 45678901,
+        "children": [
+            {
+                "currency": "BYN",
+                "balance": 42000000,
+                "pl": 4200000
+            },
+            {
+                "currency": "USD",
+                "balance": 3378901,
+                "pl": 337890
+            },
+            {
+                "currency": "RUB",
+                "balance": 300000,
+                "pl": 30000
+            }
+        ]
+    },
+    {
+        "account": "acc56",
+        "currency": "LTL",
+        "balance": 12345678,
+        "pl": 1234567,
+        "purchasingPower": 12345678,
+        "children": [
+            {
+                "currency": "LTL",
+                "balance": 11000000,
+                "pl": 1100000
+            },
+            {
+                "currency": "EUR",
+                "balance": 1145678,
+                "pl": 114567
+            },
+            {
+                "currency": "USD",
+                "balance": 200000,
+                "pl": 20000
+            }
+        ]
+    },
+    {
+        "account": "acc57",
+        "currency": "LVL",
+        "balance": 34567890,
+        "pl": 3456789,
+        "purchasingPower": 34567890,
+        "children": [
+            {
+                "currency": "LVL",
+                "balance": 31000000,
+                "pl": 3100000
+            },
+            {
+                "currency": "EUR",
+                "balance": 3267890,
+                "pl": 326789
+            },
+            {
+                "currency": "USD",
+                "balance": 300000,
+                "pl": 30000
+            }
+        ]
+    },
+    {
+        "account": "acc58",
+        "currency": "EEK",
+        "balance": 56789012,
+        "pl": 5678901,
+        "purchasingPower": 56789012,
+        "children": [
+            {
+                "currency": "EEK",
+                "balance": 52000000,
+                "pl": 5200000
+            },
+            {
+                "currency": "EUR",
+                "balance": 4489012,
+                "pl": 448901
+            },
+            {
+                "currency": "USD",
+                "balance": 300000,
+                "pl": 30000
+            }
+        ]
     }
 ]
