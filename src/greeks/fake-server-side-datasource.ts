@@ -66,9 +66,119 @@ export class FakeServerSideDatasource implements IServerSideDatasource {
             });
         }
 
+        data = this.filterResult(request, data);
         this.sortResult(request, data);
 
         return data;
+    }
+
+    private filterResult(request: IServerSideGetRowsRequest, data: DataRow[]): DataRow[] {
+        if (!request.filterModel || Object.keys(request.filterModel).length === 0) {
+            return data;
+        }
+
+        // filter only 1st level, do not filter in 2nd (currencies).
+        if (request.groupKeys?.length != 0) { return data; }
+
+        return data.filter(row => {
+            for (const [colId, filterCondition] of Object.entries(request.filterModel!)) {
+                const field = colId as keyof DataRow;
+                const value = row[field];
+                
+                if (!this.passesFilter(value, filterCondition)) {
+                    return false;
+                }
+            }
+            return true;
+        });
+    }
+
+    private passesFilter(value: any, filterCondition: any): boolean {
+        if (!filterCondition) return true;
+
+        const filterType = filterCondition.filterType || filterCondition.type;
+        
+        switch (filterType) {
+            case 'text':
+                return this.passesTextFilter(value, filterCondition);
+            case 'number':
+                return this.passesNumberFilter(value, filterCondition);
+            case 'set':
+                return this.passesSetFilter(value, filterCondition);
+            default:
+                // Handle simple filter (legacy format)
+                if (filterCondition.filter !== undefined) {
+                    return this.passesTextFilter(value, filterCondition);
+                }
+                return true;
+        }
+    }
+
+    private passesTextFilter(value: any, filterCondition: any): boolean {
+        const filterValue = filterCondition.filter;
+        if (filterValue === undefined || filterValue === null || filterValue === '') {
+            return true;
+        }
+
+        const stringValue = String(value || '').toLowerCase();
+        const filterString = String(filterValue).toLowerCase();
+        const filterType = filterCondition.type || 'contains';
+
+        switch (filterType) {
+            case 'equals':
+                return stringValue === filterString;
+            case 'notEqual':
+                return stringValue !== filterString;
+            case 'contains':
+                return stringValue.includes(filterString);
+            case 'notContains':
+                return !stringValue.includes(filterString);
+            case 'startsWith':
+                return stringValue.startsWith(filterString);
+            case 'endsWith':
+                return stringValue.endsWith(filterString);
+            default:
+                return stringValue.includes(filterString);
+        }
+    }
+
+    private passesNumberFilter(value: any, filterCondition: any): boolean {
+        const numValue = Number(value);
+        const filterValue = Number(filterCondition.filter);
+        
+        if (isNaN(numValue) || isNaN(filterValue)) {
+            return true;
+        }
+
+        const filterType = filterCondition.type || 'equals';
+
+        switch (filterType) {
+            case 'equals':
+                return numValue === filterValue;
+            case 'notEqual':
+                return numValue !== filterValue;
+            case 'lessThan':
+                return numValue < filterValue;
+            case 'lessThanOrEqual':
+                return numValue <= filterValue;
+            case 'greaterThan':
+                return numValue > filterValue;
+            case 'greaterThanOrEqual':
+                return numValue >= filterValue;
+            case 'inRange':
+                const filterTo = Number(filterCondition.filterTo);
+                return numValue >= filterValue && numValue <= filterTo;
+            default:
+                return numValue === filterValue;
+        }
+    }
+
+    private passesSetFilter(value: any, filterCondition: any): boolean {
+        const values = filterCondition.values;
+        if (!values || !Array.isArray(values)) {
+            return true;
+        }
+        return values.includes(String(value));
     }
 
     private sortResult(request: IServerSideGetRowsRequest, data: DataRow[]) {

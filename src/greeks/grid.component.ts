@@ -11,7 +11,9 @@ import {
     IsServerSideGroup,
     GetServerSideGroupKey,
     RowModelType,
-    GridApi
+    GridApi,
+    TextFilterModule,
+    NumberFilterModule
 } from 'ag-grid-community';
 import {
     ColumnMenuModule,
@@ -34,6 +36,8 @@ ModuleRegistry.registerModules([
     ContextMenuModule,
     ServerSideRowModelModule,
     ServerSideRowModelApiModule,
+    TextFilterModule,
+    NumberFilterModule,
     ValidationModule
 ]);
 
@@ -51,11 +55,11 @@ export class GridComponent {
     public theme = themeAlpine.withPart(colorSchemeDark);
 
     public columnDefs: ColDef<DataRow>[] = [
-        { field: "account", rowGroup: true, hide: true, sortable: true },
-        { field: "currency", sortable: true },
-        { field: "balance", sortable: true },
-        { field: "purchasingPower", sortable: true },
-        { field: "pl", sortable: true },
+        // { field: "account", rowGroup: true, hide: true, sortable: true },
+        { field: "currency", sortable: true, filter: false },
+        { field: "balance", sortable: true, filter: "agNumberColumnFilter" },
+        { field: "purchasingPower", sortable: true, filter: "agNumberColumnFilter" },
+        { field: "pl", sortable: true, filter: "agNumberColumnFilter" },
     ];
 
     private gridApi!: GridApi;
@@ -64,13 +68,15 @@ export class GridComponent {
         width: 235,
         flex: 1,
         sortable: false,
+        floatingFilter: true,
+        filter: false,
     };
 
     public autoGroupColumnDef: ColDef = {
         field: "account",
         headerName: "Account",
         sortable: true,
-        // colId: "account1",
+        colId: "account",
     };
 
     public rowModelType: RowModelType = "serverSide";
