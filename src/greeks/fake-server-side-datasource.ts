@@ -7,7 +7,7 @@ export class FakeServerSideDatasource implements IServerSideDatasource {
     public getRows(params: IServerSideGetRowsParams) {
         console.log("ServerSideDatasource.getRows: request = ", params.request);
         const request = params.request;
-        const allRows = this.getData(request);
+        const allRows = this.getUncutData(request);
         const doingInfinite = request.startRow != null && request.endRow != null;
         const result = doingInfinite
             ? {
@@ -21,7 +21,7 @@ export class FakeServerSideDatasource implements IServerSideDatasource {
         }, 500);
     }
 
-    private getData(request: IServerSideGetRowsRequest): DataRow[] {
+    private getUncutData(request: IServerSideGetRowsRequest): DataRow[] {
         if (request.groupKeys.length == 0) {
             return accData.map(x => {
                 const acc: DataRow = {
