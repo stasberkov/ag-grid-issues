@@ -51,11 +51,11 @@ export class GridComponent {
     public theme = themeAlpine.withPart(colorSchemeDark);
 
     public columnDefs: ColDef<DataRow>[] = [
-        { field: "account", rowGroup: true, hide: true },
-        { field: "currency" },
-        { field: "balance" },
-        { field: "purchasingPower" },
-        { field: "pl" },
+        { field: "account", rowGroup: true, hide: true, sortable: true },
+        { field: "currency", sortable: true },
+        { field: "balance", sortable: true },
+        { field: "purchasingPower", sortable: true },
+        { field: "pl", sortable: true },
     ];
 
     private gridApi!: GridApi;
@@ -69,6 +69,8 @@ export class GridComponent {
     public autoGroupColumnDef: ColDef = {
         field: "account",
         headerName: "Account",
+        sortable: true,
+        // colId: "account1",
     };
 
     public rowModelType: RowModelType = "serverSide";

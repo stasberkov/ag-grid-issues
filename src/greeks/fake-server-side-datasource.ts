@@ -22,8 +22,10 @@ export class FakeServerSideDatasource implements IServerSideDatasource {
     }
 
     private getUncutData(request: IServerSideGetRowsRequest): DataRow[] {
+        let data: DataRow[];
+        
         if (request.groupKeys.length == 0) {
-            return accData.map(x => {
+            data = accData.map(x => {
                 const acc: DataRow = {
                     account: x.account,
                     balance: x.balance,
@@ -33,23 +35,57 @@ export class FakeServerSideDatasource implements IServerSideDatasource {
                 }
                 return acc;
             });
+        } else {
+            // account is specified, need to find acc and return its children.
+            const accKey = request.groupKeys[0];
+
+            const account = accData.find(x => x.account == accKey);
+            if (!account) {
+                return [];
+            }
+
+            data = account.children.map(x => {
+                const res: DataRow = {
+                    currency: x.currency,
+                    balance: x.balance,
+                    pl: x.pl,
+                };
+                return res;
+            });
         }
 
-        // account is specified, need to find acc and return its children.
-        const accKey = request.groupKeys[0];
-
-        const account = accData.find(x => x.account == accKey);
-        if (!account) {
-            return [];
+        // Apply sorting if sortModel is provided
+        if (request.sortModel && request.sortModel.length > 0) {
+            data.sort((a, b) => {
+                for (const sortCol of request.sortModel) {
+                    const field = sortCol.colId as keyof DataRow;
+                    const valueA = a[field];
+                    const valueB = b[field];
+                    
+                    let result = 0;
+                    
+                    if (valueA == null && valueB == null) {
+                        result = 0;
+                    } else if (valueA == null) {
+                        result = -1;
+                    } else if (valueB == null) {
+                        result = 1;
+                    } else if (typeof valueA === 'string' && typeof valueB === 'string') {
+                        result = valueA.localeCompare(valueB);
+                    } else if (typeof valueA === 'number' && typeof valueB === 'number') {
+                        result = valueA - valueB;
+                    } else {
+                        result = String(valueA).localeCompare(String(valueB));
+                    }
+                    
+                    if (result !== 0) {
+                        return sortCol.sort === 'desc' ? -result : result;
+                    }
+                }
+                return 0;
+            });
         }
 
-        return account.children.map(x => {
-            const res: DataRow = {
-                currency: x.currency,
-                balance: x.balance,
-                pl: x.pl,
-            };
-            return res;
-        });
+        return data;
     }
 }
