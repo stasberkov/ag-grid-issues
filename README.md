@@ -76,5 +76,6 @@ docker push docker.at.cqg/sberkov/tree-view
 
 ## Deploy
 ```
+kubectl delete -f deployment.yaml
 kubectl apply -f deployment.yaml
 ```
