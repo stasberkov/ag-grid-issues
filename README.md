@@ -73,3 +73,8 @@ docker run -d -p 8012:80 docker.at.cqg/sberkov/tree-view
 ```
 docker push docker.at.cqg/sberkov/tree-view  
 ```
+
+## Deploy
+```
+kubectl apply -f deployment.yaml
+```
