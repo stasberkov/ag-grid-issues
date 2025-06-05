@@ -13,7 +13,8 @@ import {
     RowModelType,
     GridApi,
     TextFilterModule,
-    NumberFilterModule
+    NumberFilterModule,
+    GetRowIdFunc
 } from 'ag-grid-community';
 import {
     ColumnMenuModule,
@@ -27,7 +28,7 @@ import { FormsModule } from '@angular/forms';
 import { CommonModule } from '@angular/common';
 
 import { DataRow } from './data-row';
-import { FakeServerSideDatasource } from './fake-server-side-datasource';
+import { FakeServerSideDatasource, BalanceUpdate } from './fake-server-side-datasource';
 
 ModuleRegistry.registerModules([
     ColumnsToolPanelModule,
@@ -93,6 +94,17 @@ export class GridComponent {
         return dataItem.account;
     };
 
+    public getRowId: GetRowIdFunc<DataRow> = (params) => {
+        // For account level rows (group rows)
+        if (params.data.account) {
+            return params.data.account;
+        }
+        // For currency level rows (leaf rows)
+        // Use combination of parent account and currency as unique ID
+        const parentRoute = params.parentKeys?.join('-') || 'root';
+        return `${parentRoute}-${params.data.currency}`;
+    };
+
     public refreshCache(route: string[]) {
         this.gridApi.refreshServerSide({ route: route, purge: true });
     }
@@ -100,10 +112,28 @@ export class GridComponent {
     public onGridReady(params: GridReadyEvent) {
         this.gridApi = params.api;
         const datasource = new FakeServerSideDatasource();
+        
         datasource.rowsProvided.subscribe(() => {
             const cache = this.gridApi.getCacheBlockState();
             console.log("cache = ", cache);
         });
+
+        // Subscribe to balance updates and apply them to the grid
+        datasource.balanceUpdates.subscribe((updates: BalanceUpdate[]) => {
+            updates.forEach(update => {
+                this.gridApi.applyServerSideTransaction({
+                    route: update.route,
+                    add: update.add,
+                    update: update.update,
+                    remove: update.remove
+                });
+            });
+            console.log(`Applied balance updates to grid`, updates);
+        });
+
         params.api!.setGridOption("serverSideDatasource", datasource);
+        
+        // Start balance simulation
+        datasource.startBalanceSimulation();
     }
 }

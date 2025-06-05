@@ -4,9 +4,19 @@ import { DataRow } from './data-row';
 import accData from "./acc-data.json";
 import { Subject } from 'rxjs';
 
+export interface BalanceUpdate {
+    route?: string[];
+    add?: Partial<DataRow>[];
+    update?: Partial<DataRow>[];
+    remove?: Partial<DataRow>[];
+}
+
 export class FakeServerSideDatasource implements IServerSideDatasource {
     private readonly rowsProvidedSubject = new Subject<void>();
     public readonly rowsProvided = this.rowsProvidedSubject.asObservable();
+
+    private readonly balanceUpdatesSubject = new Subject<BalanceUpdate[]>();
+    public readonly balanceUpdates = this.balanceUpdatesSubject.asObservable();
 
     public getRows(params: IServerSideGetRowsParams) {
         console.log("getRows: request = ", params.request);
@@ -216,6 +226,36 @@ export class FakeServerSideDatasource implements IServerSideDatasource {
                 }
                 return 0;
             });
+        }
+    }
+
+    public startBalanceSimulation() {
+        setInterval(() => {
+            this.simulateBalanceChange();
+        }, 2000);
+    }
+
+    private simulateBalanceChange() {
+        const updates: BalanceUpdate[] = [];
+
+        for (let i = 1; i <= 58; i++) {
+            const accountId = `acc${i}`;
+
+            // Update top-level account balances (route with single account ID)
+            updates.push({
+                // route: [accountId],
+                update: [{
+                    account: accountId,
+                    balance: Math.max(0, Math.random() * 10000000),
+                    pl: (Math.random() - 0.5) * 10000,
+                    purchasingPower: Math.max(0, Math.random() * 1000000)
+                }]
+            });
+        }
+
+        if (updates.length > 0) {
+            this.balanceUpdatesSubject.next(updates);
+            console.log(`Generated ${updates.length} top-level balance updates for all accounts`);
         }
     }
 }
