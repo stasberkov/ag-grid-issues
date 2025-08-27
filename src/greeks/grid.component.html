@@ -1,6 +1,6 @@
 <ag-grid-angular
   [theme]="theme"
-  style="height: 800px"
+  style="height: 600px"
   [maxBlocksInCache]="2"
   [columnDefs]="columnDefs"
   [defaultColDef]="defaultColDef"
@@ -9,7 +9,10 @@
   [getRowId]="getRowId"
   [treeData]="true"
   [cacheBlockSize]="cacheBlockSize"
+  [serverSideEnableClientSideSort]="true"
   [isServerSideGroup]="isServerSideGroup"
   [getServerSideGroupKey]="getServerSideGroupKey"
   (gridReady)="onGridReady($event)"
 />
+
+<button type="button" (click)="onDelete()">Delete</button>

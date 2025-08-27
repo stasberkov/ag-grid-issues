@@ -82,7 +82,11 @@ export class FakeServerSideDatasource implements IServerSideDatasource {
         }
 
         data = this.filterResult(request, data);
-        this.sortResult(request, data);
+
+        // sort only top rows
+        if (request.groupKeys.length == 0) {
+            this.sortResult(request, data);
+        }
 
         return data;
     }

@@ -1,0 +1,2757 @@
+[
+  {
+    "account": "acc59",
+    "currency": "AUD",
+    "balance": 20236356,
+    "pl": 2091172,
+    "purchasingPower": 19143188,
+    "children": [
+      {
+        "currency": "CHF",
+        "balance": 2896054,
+        "pl": -301405
+      },
+      {
+        "currency": "DKK",
+        "balance": 17340302,
+        "pl": 943319
+      }
+    ]
+  },
+  {
+    "account": "acc60",
+    "currency": "NOK",
+    "balance": 41422025,
+    "pl": 2124318,
+    "purchasingPower": 43111730,
+    "children": [
+      {
+        "currency": "EEK",
+        "balance": 8600598,
+        "pl": -898421
+      },
+      {
+        "currency": "USD",
+        "balance": 5511848,
+        "pl": -292980
+      },
+      {
+        "currency": "USD",
+        "balance": 15090756,
+        "pl": 1360144
+      },
+      {
+        "currency": "EUR",
+        "balance": 137432,
+        "pl": 17663
+      },
+      {
+        "currency": "AUD",
+        "balance": 12081391,
+        "pl": 920629
+      }
+    ]
+  },
+  {
+    "account": "acc61",
+    "currency": "AUD",
+    "balance": 14891904,
+    "pl": -1338612,
+    "purchasingPower": 16158298,
+    "children": [
+      {
+        "currency": "NOK",
+        "balance": 3451795,
+        "pl": 185381
+      },
+      {
+        "currency": "CAD",
+        "balance": 3660474,
+        "pl": 201512
+      },
+      {
+        "currency": "JPY",
+        "balance": 2932912,
+        "pl": 299984
+      },
+      {
+        "currency": "NOK",
+        "balance": 240251,
+        "pl": -28167
+      },
+      {
+        "currency": "EUR",
+        "balance": 4606472,
+        "pl": 467140
+      }
+    ]
+  },
+  {
+    "account": "acc62",
+    "currency": "EEK",
+    "balance": 97020343,
+    "pl": 11449196,
+    "purchasingPower": 103791429,
+    "children": [
+      {
+        "currency": "AUD",
+        "balance": 55636016,
+        "pl": 3447724
+      },
+      {
+        "currency": "DKK",
+        "balance": 21689726,
+        "pl": 2264075
+      },
+      {
+        "currency": "AUD",
+        "balance": 9405067,
+        "pl": 1070219
+      },
+      {
+        "currency": "GBP",
+        "balance": 469605,
+        "pl": 57802
+      },
+      {
+        "currency": "AUD",
+        "balance": 9819929,
+        "pl": 862263
+      }
+    ]
+  },
+  {
+    "account": "acc63",
+    "currency": "JPY",
+    "balance": 63176077,
+    "pl": -5044921,
+    "purchasingPower": 68137866,
+    "children": [
+      {
+        "currency": "AUD",
+        "balance": 27016908,
+        "pl": 3766823
+      },
+      {
+        "currency": "CAD",
+        "balance": 10211345,
+        "pl": -1116633
+      },
+      {
+        "currency": "AUD",
+        "balance": 25947824,
+        "pl": 2413534
+      }
+    ]
+  },
+  {
+    "account": "acc64",
+    "currency": "DKK",
+    "balance": 62265700,
+    "pl": 6962022,
+    "purchasingPower": 60419855,
+    "children": [
+      {
+        "currency": "EUR",
+        "balance": 11333146,
+        "pl": 1698945
+      },
+      {
+        "currency": "NOK",
+        "balance": 21905457,
+        "pl": 1503725
+      },
+      {
+        "currency": "NOK",
+        "balance": 29027097,
+        "pl": 2026776
+      }
+    ]
+  },
+  {
+    "account": "acc65",
+    "currency": "EEK",
+    "balance": 33766378,
+    "pl": 1810224,
+    "purchasingPower": 31005948,
+    "children": [
+      {
+        "currency": "AUD",
+        "balance": 14489860,
+        "pl": 1553809
+      },
+      {
+        "currency": "JPY",
+        "balance": 567436,
+        "pl": -55428
+      },
+      {
+        "currency": "USD",
+        "balance": 4729224,
+        "pl": 438268
+      },
+      {
+        "currency": "AUD",
+        "balance": 2062103,
+        "pl": 215694
+      },
+      {
+        "currency": "NOK",
+        "balance": 11917755,
+        "pl": 616989
+      }
+    ]
+  },
+  {
+    "account": "acc66",
+    "currency": "GBP",
+    "balance": 33556737,
+    "pl": 3657047,
+    "purchasingPower": 31857373,
+    "children": [
+      {
+        "currency": "SEK",
+        "balance": 2620335,
+        "pl": 212983
+      },
+      {
+        "currency": "CAD",
+        "balance": 18058359,
+        "pl": -2037855
+      },
+      {
+        "currency": "SEK",
+        "balance": 6871494,
+        "pl": 683610
+      },
+      {
+        "currency": "SEK",
+        "balance": 3248578,
+        "pl": -324677
+      },
+      {
+        "currency": "USD",
+        "balance": 2757971,
+        "pl": -221463
+      }
+    ]
+  },
+  {
+    "account": "acc67",
+    "currency": "DKK",
+    "balance": 61191475,
+    "pl": -6522381,
+    "purchasingPower": 63634296,
+    "children": [
+      {
+        "currency": "USD",
+        "balance": 4317715,
+        "pl": 320576
+      },
+      {
+        "currency": "CHF",
+        "balance": 22716307,
+        "pl": 1750196
+      },
+      {
+        "currency": "EEK",
+        "balance": 12994555,
+        "pl": 1838221
+      },
+      {
+        "currency": "JPY",
+        "balance": 6075312,
+        "pl": 774684
+      },
+      {
+        "currency": "NOK",
+        "balance": 15087586,
+        "pl": 1251770
+      }
+    ]
+  },
+  {
+    "account": "acc68",
+    "currency": "EUR",
+    "balance": 70887263,
+    "pl": -7177202,
+    "purchasingPower": 65056472,
+    "children": [
+      {
+        "currency": "CHF",
+        "balance": 8767892,
+        "pl": -865981
+      },
+      {
+        "currency": "GBP",
+        "balance": 15317509,
+        "pl": 1473559
+      },
+      {
+        "currency": "SEK",
+        "balance": 17264770,
+        "pl": -1143285
+      },
+      {
+        "currency": "GBP",
+        "balance": 1631561,
+        "pl": 110183
+      },
+      {
+        "currency": "EEK",
+        "balance": 27905531,
+        "pl": -2989081
+      }
+    ]
+  },
+  {
+    "account": "acc69",
+    "currency": "USD",
+    "balance": 65888480,
+    "pl": 9089458,
+    "purchasingPower": 62994740,
+    "children": [
+      {
+        "currency": "CAD",
+        "balance": 21299033,
+        "pl": 2041275
+      },
+      {
+        "currency": "CHF",
+        "balance": 22871400,
+        "pl": 2332728
+      },
+      {
+        "currency": "DKK",
+        "balance": 12853065,
+        "pl": 1911454
+      },
+      {
+        "currency": "CHF",
+        "balance": 2327362,
+        "pl": 305123
+      },
+      {
+        "currency": "CHF",
+        "balance": 6537620,
+        "pl": 611368
+      }
+    ]
+  },
+  {
+    "account": "acc70",
+    "currency": "JPY",
+    "balance": 95916286,
+    "pl": 8867632,
+    "purchasingPower": 89122340,
+    "children": [
+      {
+        "currency": "CHF",
+        "balance": 8478434,
+        "pl": 577044
+      },
+      {
+        "currency": "EEK",
+        "balance": 27288684,
+        "pl": 3908208
+      },
+      {
+        "currency": "CAD",
+        "balance": 27310025,
+        "pl": -3767719
+      },
+      {
+        "currency": "GBP",
+        "balance": 32839143,
+        "pl": 3714119
+      }
+    ]
+  },
+  {
+    "account": "acc71",
+    "currency": "EUR",
+    "balance": 57946568,
+    "pl": 4034604,
+    "purchasingPower": 53035083,
+    "children": [
+      {
+        "currency": "CHF",
+        "balance": 31924204,
+        "pl": -4542525
+      },
+      {
+        "currency": "NOK",
+        "balance": 9272253,
+        "pl": -955721
+      },
+      {
+        "currency": "GBP",
+        "balance": 16750111,
+        "pl": 1683940
+      }
+    ]
+  },
+  {
+    "account": "acc72",
+    "currency": "SEK",
+    "balance": 31416730,
+    "pl": -3630014,
+    "purchasingPower": 33747146,
+    "children": [
+      {
+        "currency": "GBP",
+        "balance": 5070075,
+        "pl": -518855
+      },
+      {
+        "currency": "CAD",
+        "balance": 2897957,
+        "pl": 422779
+      },
+      {
+        "currency": "AUD",
+        "balance": 4793026,
+        "pl": 705216
+      },
+      {
+        "currency": "DKK",
+        "balance": 18655672,
+        "pl": 1438787
+      }
+    ]
+  },
+  {
+    "account": "acc73",
+    "currency": "EEK",
+    "balance": 79468409,
+    "pl": 6438360,
+    "purchasingPower": 72645505,
+    "children": [
+      {
+        "currency": "GBP",
+        "balance": 22948260,
+        "pl": 1363933
+      },
+      {
+        "currency": "EUR",
+        "balance": 56520149,
+        "pl": 7274503
+      }
+    ]
+  },
+  {
+    "account": "acc74",
+    "currency": "JPY",
+    "balance": 47522968,
+    "pl": 3423403,
+    "purchasingPower": 47465839,
+    "children": [
+      {
+        "currency": "USD",
+        "balance": 15597650,
+        "pl": 1800398
+      },
+      {
+        "currency": "GBP",
+        "balance": 2017704,
+        "pl": 178245
+      },
+      {
+        "currency": "AUD",
+        "balance": 9615773,
+        "pl": 503848
+      },
+      {
+        "currency": "EUR",
+        "balance": 7765289,
+        "pl": 572098
+      },
+      {
+        "currency": "GBP",
+        "balance": 12526552,
+        "pl": 931068
+      }
+    ]
+  },
+  {
+    "account": "acc75",
+    "currency": "SEK",
+    "balance": 88709317,
+    "pl": 9632586,
+    "purchasingPower": 96810383,
+    "children": [
+      {
+        "currency": "JPY",
+        "balance": 51913296,
+        "pl": 6928401
+      },
+      {
+        "currency": "USD",
+        "balance": 7417522,
+        "pl": -1098175
+      },
+      {
+        "currency": "EEK",
+        "balance": 13851903,
+        "pl": 1491130
+      },
+      {
+        "currency": "AUD",
+        "balance": 7703385,
+        "pl": -858203
+      },
+      {
+        "currency": "EUR",
+        "balance": 7823211,
+        "pl": 942258
+      }
+    ]
+  },
+  {
+    "account": "acc76",
+    "currency": "GBP",
+    "balance": 80501099,
+    "pl": -11138011,
+    "purchasingPower": 75690013,
+    "children": [
+      {
+        "currency": "JPY",
+        "balance": 26141255,
+        "pl": 2615651
+      },
+      {
+        "currency": "AUD",
+        "balance": 54359844,
+        "pl": 4340982
+      }
+    ]
+  },
+  {
+    "account": "acc77",
+    "currency": "SEK",
+    "balance": 46738547,
+    "pl": -3156350,
+    "purchasingPower": 46147129,
+    "children": [
+      {
+        "currency": "EUR",
+        "balance": 14182524,
+        "pl": 1598228
+      },
+      {
+        "currency": "DKK",
+        "balance": 32556023,
+        "pl": 1827885
+      }
+    ]
+  },
+  {
+    "account": "acc78",
+    "currency": "NOK",
+    "balance": 17259341,
+    "pl": 2036705,
+    "purchasingPower": 15939695,
+    "children": [
+      {
+        "currency": "EEK",
+        "balance": 2862207,
+        "pl": 236387
+      },
+      {
+        "currency": "EEK",
+        "balance": 6062801,
+        "pl": 649106
+      },
+      {
+        "currency": "AUD",
+        "balance": 3929743,
+        "pl": 446689
+      },
+      {
+        "currency": "USD",
+        "balance": 2434924,
+        "pl": 168051
+      },
+      {
+        "currency": "GBP",
+        "balance": 1969666,
+        "pl": -100781
+      }
+    ]
+  },
+  {
+    "account": "acc79",
+    "currency": "NOK",
+    "balance": 31742713,
+    "pl": 2347877,
+    "purchasingPower": 32863906,
+    "children": [
+      {
+        "currency": "DKK",
+        "balance": 8028784,
+        "pl": 401656
+      },
+      {
+        "currency": "AUD",
+        "balance": 1269806,
+        "pl": 66969
+      },
+      {
+        "currency": "EEK",
+        "balance": 3531563,
+        "pl": -484615
+      },
+      {
+        "currency": "CHF",
+        "balance": 18912560,
+        "pl": 2284399
+      }
+    ]
+  },
+  {
+    "account": "acc80",
+    "currency": "EEK",
+    "balance": 64751031,
+    "pl": 5280548,
+    "purchasingPower": 65215806,
+    "children": [
+      {
+        "currency": "SEK",
+        "balance": 23460032,
+        "pl": 2349529
+      },
+      {
+        "currency": "EUR",
+        "balance": 1671093,
+        "pl": -121956
+      },
+      {
+        "currency": "DKK",
+        "balance": 8713903,
+        "pl": 1194138
+      },
+      {
+        "currency": "CHF",
+        "balance": 13655308,
+        "pl": 940967
+      },
+      {
+        "currency": "EUR",
+        "balance": 17250695,
+        "pl": 2259660
+      }
+    ]
+  },
+  {
+    "account": "acc81",
+    "currency": "JPY",
+    "balance": 87524646,
+    "pl": -12789538,
+    "purchasingPower": 79247275,
+    "children": [
+      {
+        "currency": "GBP",
+        "balance": 39915231,
+        "pl": 2863753
+      },
+      {
+        "currency": "EUR",
+        "balance": 22641137,
+        "pl": 1181032
+      },
+      {
+        "currency": "GBP",
+        "balance": 24968278,
+        "pl": 1383425
+      }
+    ]
+  },
+  {
+    "account": "acc82",
+    "currency": "JPY",
+    "balance": 14820576,
+    "pl": 987820,
+    "purchasingPower": 15125296,
+    "children": [
+      {
+        "currency": "GBP",
+        "balance": 3991733,
+        "pl": 574220
+      },
+      {
+        "currency": "CAD",
+        "balance": 3955495,
+        "pl": 574533
+      },
+      {
+        "currency": "CAD",
+        "balance": 605701,
+        "pl": 43203
+      },
+      {
+        "currency": "DKK",
+        "balance": 3449178,
+        "pl": 321186
+      },
+      {
+        "currency": "CHF",
+        "balance": 2818469,
+        "pl": 197020
+      }
+    ]
+  },
+  {
+    "account": "acc83",
+    "currency": "USD",
+    "balance": 31803028,
+    "pl": -2489750,
+    "purchasingPower": 30242194,
+    "children": [
+      {
+        "currency": "EUR",
+        "balance": 18011465,
+        "pl": 2508198
+      },
+      {
+        "currency": "EEK",
+        "balance": 1129114,
+        "pl": 58702
+      },
+      {
+        "currency": "DKK",
+        "balance": 1186032,
+        "pl": -74471
+      },
+      {
+        "currency": "JPY",
+        "balance": 11476417,
+        "pl": 976370
+      }
+    ]
+  },
+  {
+    "account": "acc84",
+    "currency": "SEK",
+    "balance": 42783276,
+    "pl": 6281453,
+    "purchasingPower": 45893780,
+    "children": [
+      {
+        "currency": "CAD",
+        "balance": 6117470,
+        "pl": -820536
+      },
+      {
+        "currency": "USD",
+        "balance": 6681879,
+        "pl": -705056
+      },
+      {
+        "currency": "JPY",
+        "balance": 13718118,
+        "pl": 955853
+      },
+      {
+        "currency": "GBP",
+        "balance": 16265809,
+        "pl": 1893790
+      }
+    ]
+  },
+  {
+    "account": "acc85",
+    "currency": "CHF",
+    "balance": 33548144,
+    "pl": 4003829,
+    "purchasingPower": 30898476,
+    "children": [
+      {
+        "currency": "NOK",
+        "balance": 17173751,
+        "pl": -2255794
+      },
+      {
+        "currency": "AUD",
+        "balance": 38523,
+        "pl": -3413
+      },
+      {
+        "currency": "GBP",
+        "balance": 16335870,
+        "pl": -1833009
+      }
+    ]
+  },
+  {
+    "account": "acc86",
+    "currency": "GBP",
+    "balance": 86509515,
+    "pl": 8977479,
+    "purchasingPower": 81762830,
+    "children": [
+      {
+        "currency": "SEK",
+        "balance": 40832278,
+        "pl": -5673577
+      },
+      {
+        "currency": "CHF",
+        "balance": 25375762,
+        "pl": 1896311
+      },
+      {
+        "currency": "JPY",
+        "balance": 20301475,
+        "pl": 2517270
+      }
+    ]
+  },
+  {
+    "account": "acc87",
+    "currency": "CAD",
+    "balance": 84184064,
+    "pl": 5450733,
+    "purchasingPower": 85262441,
+    "children": [
+      {
+        "currency": "EEK",
+        "balance": 3967250,
+        "pl": -242600
+      },
+      {
+        "currency": "CHF",
+        "balance": 20064062,
+        "pl": 1730304
+      },
+      {
+        "currency": "GBP",
+        "balance": 60152752,
+        "pl": 3149099
+      }
+    ]
+  },
+  {
+    "account": "acc88",
+    "currency": "CHF",
+    "balance": 24965834,
+    "pl": 3450845,
+    "purchasingPower": 23268370,
+    "children": [
+      {
+        "currency": "GBP",
+        "balance": 1991941,
+        "pl": 204078
+      },
+      {
+        "currency": "DKK",
+        "balance": 10612413,
+        "pl": 670301
+      },
+      {
+        "currency": "EUR",
+        "balance": 12361480,
+        "pl": -933200
+      }
+    ]
+  },
+  {
+    "account": "acc89",
+    "currency": "GBP",
+    "balance": 5265521,
+    "pl": 651058,
+    "purchasingPower": 5224229,
+    "children": [
+      {
+        "currency": "EUR",
+        "balance": 2215281,
+        "pl": 260837
+      },
+      {
+        "currency": "SEK",
+        "balance": 1256092,
+        "pl": 174817
+      },
+      {
+        "currency": "SEK",
+        "balance": 587662,
+        "pl": 50413
+      },
+      {
+        "currency": "SEK",
+        "balance": 1206486,
+        "pl": 144533
+      }
+    ]
+  },
+  {
+    "account": "acc90",
+    "currency": "SEK",
+    "balance": 41877710,
+    "pl": -2556044,
+    "purchasingPower": 44707282,
+    "children": [
+      {
+        "currency": "JPY",
+        "balance": 20619726,
+        "pl": -1940739
+      },
+      {
+        "currency": "AUD",
+        "balance": 991628,
+        "pl": 129009
+      },
+      {
+        "currency": "JPY",
+        "balance": 967265,
+        "pl": 132390
+      },
+      {
+        "currency": "NOK",
+        "balance": 11186838,
+        "pl": -966421
+      },
+      {
+        "currency": "EEK",
+        "balance": 8112253,
+        "pl": 1006057
+      }
+    ]
+  },
+  {
+    "account": "acc91",
+    "currency": "GBP",
+    "balance": 10573375,
+    "pl": 572250,
+    "purchasingPower": 10975053,
+    "children": [
+      {
+        "currency": "USD",
+        "balance": 6150537,
+        "pl": -657143
+      },
+      {
+        "currency": "SEK",
+        "balance": 984710,
+        "pl": 130038
+      },
+      {
+        "currency": "DKK",
+        "balance": 810033,
+        "pl": 75991
+      },
+      {
+        "currency": "AUD",
+        "balance": 2628095,
+        "pl": 385703
+      }
+    ]
+  },
+  {
+    "account": "acc92",
+    "currency": "GBP",
+    "balance": 62903553,
+    "pl": 9335823,
+    "purchasingPower": 56658045,
+    "children": [
+      {
+        "currency": "CAD",
+        "balance": 30337932,
+        "pl": -4104878
+      },
+      {
+        "currency": "JPY",
+        "balance": 32565621,
+        "pl": 4037318
+      }
+    ]
+  },
+  {
+    "account": "acc93",
+    "currency": "CAD",
+    "balance": 72210363,
+    "pl": 5433600,
+    "purchasingPower": 77555424,
+    "children": [
+      {
+        "currency": "AUD",
+        "balance": 26117826,
+        "pl": 3309293
+      },
+      {
+        "currency": "USD",
+        "balance": 16487434,
+        "pl": 2423519
+      },
+      {
+        "currency": "USD",
+        "balance": 9825069,
+        "pl": -864825
+      },
+      {
+        "currency": "EUR",
+        "balance": 19780034,
+        "pl": 1382172
+      }
+    ]
+  },
+  {
+    "account": "acc94",
+    "currency": "EEK",
+    "balance": 70280079,
+    "pl": 7770585,
+    "purchasingPower": 71263476,
+    "children": [
+      {
+        "currency": "EUR",
+        "balance": 12805918,
+        "pl": 1564689
+      },
+      {
+        "currency": "USD",
+        "balance": 14877610,
+        "pl": -1197207
+      },
+      {
+        "currency": "GBP",
+        "balance": 42596551,
+        "pl": 4026433
+      }
+    ]
+  },
+  {
+    "account": "acc95",
+    "currency": "EUR",
+    "balance": 23393401,
+    "pl": -1788485,
+    "purchasingPower": 25399206,
+    "children": [
+      {
+        "currency": "SEK",
+        "balance": 2008084,
+        "pl": 164120
+      },
+      {
+        "currency": "JPY",
+        "balance": 3582611,
+        "pl": 432739
+      },
+      {
+        "currency": "JPY",
+        "balance": 1392752,
+        "pl": -178709
+      },
+      {
+        "currency": "CHF",
+        "balance": 16409954,
+        "pl": 1952888
+      }
+    ]
+  },
+  {
+    "account": "acc96",
+    "currency": "CAD",
+    "balance": 98590127,
+    "pl": -11665645,
+    "purchasingPower": 95327770,
+    "children": [
+      {
+        "currency": "SEK",
+        "balance": 25471878,
+        "pl": 2654542
+      },
+      {
+        "currency": "AUD",
+        "balance": 73118249,
+        "pl": 8166690
+      }
+    ]
+  },
+  {
+    "account": "acc97",
+    "currency": "AUD",
+    "balance": 5614988,
+    "pl": 741608,
+    "purchasingPower": 5056170,
+    "children": [
+      {
+        "currency": "DKK",
+        "balance": 1644203,
+        "pl": 208305
+      },
+      {
+        "currency": "CHF",
+        "balance": 671059,
+        "pl": -39547
+      },
+      {
+        "currency": "DKK",
+        "balance": 1322091,
+        "pl": 141439
+      },
+      {
+        "currency": "NOK",
+        "balance": 555748,
+        "pl": 62873
+      },
+      {
+        "currency": "DKK",
+        "balance": 1421887,
+        "pl": 195848
+      }
+    ]
+  },
+  {
+    "account": "acc98",
+    "currency": "JPY",
+    "balance": 47592767,
+    "pl": 3543691,
+    "purchasingPower": 44609743,
+    "children": [
+      {
+        "currency": "CAD",
+        "balance": 10732013,
+        "pl": 1511948
+      },
+      {
+        "currency": "AUD",
+        "balance": 19472109,
+        "pl": -1898852
+      },
+      {
+        "currency": "CAD",
+        "balance": 1972579,
+        "pl": 158727
+      },
+      {
+        "currency": "USD",
+        "balance": 15416066,
+        "pl": -833520
+      }
+    ]
+  },
+  {
+    "account": "acc99",
+    "currency": "EUR",
+    "balance": 22206562,
+    "pl": 2027939,
+    "purchasingPower": 21957974,
+    "children": [
+      {
+        "currency": "DKK",
+        "balance": 842155,
+        "pl": -46897
+      },
+      {
+        "currency": "EEK",
+        "balance": 8311351,
+        "pl": -619803
+      },
+      {
+        "currency": "USD",
+        "balance": 6726507,
+        "pl": -571463
+      },
+      {
+        "currency": "DKK",
+        "balance": 6326549,
+        "pl": 592934
+      }
+    ]
+  },
+  {
+    "account": "acc100",
+    "currency": "CHF",
+    "balance": 27175460,
+    "pl": 2173346,
+    "purchasingPower": 25292504,
+    "children": [
+      {
+        "currency": "EEK",
+        "balance": 3179322,
+        "pl": 397733
+      },
+      {
+        "currency": "EEK",
+        "balance": 9918311,
+        "pl": -1190502
+      },
+      {
+        "currency": "CAD",
+        "balance": 2935116,
+        "pl": -407240
+      },
+      {
+        "currency": "AUD",
+        "balance": 426244,
+        "pl": 35210
+      },
+      {
+        "currency": "EUR",
+        "balance": 10716467,
+        "pl": -1558758
+      }
+    ]
+  },
+  {
+    "account": "acc101",
+    "currency": "GBP",
+    "balance": 15428771,
+    "pl": -2002540,
+    "purchasingPower": 16678819,
+    "children": [
+      {
+        "currency": "CHF",
+        "balance": 795990,
+        "pl": 91450
+      },
+      {
+        "currency": "SEK",
+        "balance": 5047017,
+        "pl": 547219
+      },
+      {
+        "currency": "JPY",
+        "balance": 42041,
+        "pl": 4160
+      },
+      {
+        "currency": "SEK",
+        "balance": 9543723,
+        "pl": 1006003
+      }
+    ]
+  },
+  {
+    "account": "acc102",
+    "currency": "CHF",
+    "balance": 29079296,
+    "pl": -2334498,
+    "purchasingPower": 31170113,
+    "children": [
+      {
+        "currency": "USD",
+        "balance": 16925151,
+        "pl": -1718894
+      },
+      {
+        "currency": "JPY",
+        "balance": 1223065,
+        "pl": 131818
+      },
+      {
+        "currency": "GBP",
+        "balance": 10931080,
+        "pl": -973413
+      }
+    ]
+  },
+  {
+    "account": "acc103",
+    "currency": "CAD",
+    "balance": 25831842,
+    "pl": -2798258,
+    "purchasingPower": 27999499,
+    "children": [
+      {
+        "currency": "SEK",
+        "balance": 6926001,
+        "pl": 711030
+      },
+      {
+        "currency": "EEK",
+        "balance": 4050487,
+        "pl": -324203
+      },
+      {
+        "currency": "CHF",
+        "balance": 8629232,
+        "pl": 1289738
+      },
+      {
+        "currency": "JPY",
+        "balance": 1970790,
+        "pl": -182939
+      },
+      {
+        "currency": "NOK",
+        "balance": 4255332,
+        "pl": 273850
+      }
+    ]
+  },
+  {
+    "account": "acc104",
+    "currency": "DKK",
+    "balance": 4477326,
+    "pl": 224321,
+    "purchasingPower": 4847368,
+    "children": [
+      {
+        "currency": "USD",
+        "balance": 2474709,
+        "pl": -169853
+      },
+      {
+        "currency": "NOK",
+        "balance": 607519,
+        "pl": -74226
+      },
+      {
+        "currency": "USD",
+        "balance": 53813,
+        "pl": 6837
+      },
+      {
+        "currency": "SEK",
+        "balance": 503790,
+        "pl": 68975
+      },
+      {
+        "currency": "JPY",
+        "balance": 837495,
+        "pl": 111192
+      }
+    ]
+  },
+  {
+    "account": "acc105",
+    "currency": "GBP",
+    "balance": 45085541,
+    "pl": 4888209,
+    "purchasingPower": 42312550,
+    "children": [
+      {
+        "currency": "JPY",
+        "balance": 1534779,
+        "pl": -183829
+      },
+      {
+        "currency": "SEK",
+        "balance": 2519399,
+        "pl": -155142
+      },
+      {
+        "currency": "NOK",
+        "balance": 41031363,
+        "pl": -5141700
+      }
+    ]
+  },
+  {
+    "account": "acc106",
+    "currency": "EEK",
+    "balance": 16135955,
+    "pl": 2270250,
+    "purchasingPower": 17031756,
+    "children": [
+      {
+        "currency": "JPY",
+        "balance": 9330615,
+        "pl": 1034306
+      },
+      {
+        "currency": "SEK",
+        "balance": 3329524,
+        "pl": -385956
+      },
+      {
+        "currency": "NOK",
+        "balance": 1905102,
+        "pl": -152209
+      },
+      {
+        "currency": "EUR",
+        "balance": 1570714,
+        "pl": 213270
+      }
+    ]
+  },
+  {
+    "account": "acc107",
+    "currency": "CHF",
+    "balance": 37272965,
+    "pl": -3414436,
+    "purchasingPower": 37330478,
+    "children": [
+      {
+        "currency": "EEK",
+        "balance": 11175905,
+        "pl": -1394212
+      },
+      {
+        "currency": "CAD",
+        "balance": 3687007,
+        "pl": 243874
+      },
+      {
+        "currency": "AUD",
+        "balance": 22410053,
+        "pl": -1827441
+      }
+    ]
+  },
+  {
+    "account": "acc108",
+    "currency": "JPY",
+    "balance": 74316959,
+    "pl": 6107636,
+    "purchasingPower": 80766615,
+    "children": [
+      {
+        "currency": "AUD",
+        "balance": 28609949,
+        "pl": 2283295
+      },
+      {
+        "currency": "CAD",
+        "balance": 12905444,
+        "pl": 1127709
+      },
+      {
+        "currency": "GBP",
+        "balance": 32801566,
+        "pl": -3973382
+      }
+    ]
+  },
+  {
+    "account": "acc109",
+    "currency": "DKK",
+    "balance": 82126325,
+    "pl": 7068801,
+    "purchasingPower": 80412460,
+    "children": [
+      {
+        "currency": "NOK",
+        "balance": 10816618,
+        "pl": -580797
+      },
+      {
+        "currency": "CHF",
+        "balance": 40992214,
+        "pl": -2512549
+      },
+      {
+        "currency": "CAD",
+        "balance": 30317493,
+        "pl": 4111598
+      }
+    ]
+  },
+  {
+    "account": "acc110",
+    "currency": "EUR",
+    "balance": 33557971,
+    "pl": 1740758,
+    "purchasingPower": 33693779,
+    "children": [
+      {
+        "currency": "JPY",
+        "balance": 18030774,
+        "pl": -973308
+      },
+      {
+        "currency": "CAD",
+        "balance": 15527197,
+        "pl": -2124453
+      }
+    ]
+  },
+  {
+    "account": "acc111",
+    "currency": "NOK",
+    "balance": 48256088,
+    "pl": -4671203,
+    "purchasingPower": 46144817,
+    "children": [
+      {
+        "currency": "EEK",
+        "balance": 10403998,
+        "pl": 1397819
+      },
+      {
+        "currency": "AUD",
+        "balance": 37852090,
+        "pl": 4529401
+      }
+    ]
+  },
+  {
+    "account": "acc112",
+    "currency": "CHF",
+    "balance": 29390854,
+    "pl": 2300126,
+    "purchasingPower": 32128339,
+    "children": [
+      {
+        "currency": "JPY",
+        "balance": 14742756,
+        "pl": 1919467
+      },
+      {
+        "currency": "AUD",
+        "balance": 14648098,
+        "pl": 797460
+      }
+    ]
+  },
+  {
+    "account": "acc113",
+    "currency": "EEK",
+    "balance": 68152410,
+    "pl": 6381563,
+    "purchasingPower": 67947212,
+    "children": [
+      {
+        "currency": "SEK",
+        "balance": 17146495,
+        "pl": -1530347
+      },
+      {
+        "currency": "SEK",
+        "balance": 7266144,
+        "pl": 887206
+      },
+      {
+        "currency": "AUD",
+        "balance": 26001093,
+        "pl": -2692105
+      },
+      {
+        "currency": "SEK",
+        "balance": 5067468,
+        "pl": 259144
+      },
+      {
+        "currency": "GBP",
+        "balance": 12671210,
+        "pl": -1637897
+      }
+    ]
+  },
+  {
+    "account": "acc114",
+    "currency": "DKK",
+    "balance": 34630495,
+    "pl": -4814137,
+    "purchasingPower": 37221330,
+    "children": [
+      {
+        "currency": "USD",
+        "balance": 2071604,
+        "pl": 172553
+      },
+      {
+        "currency": "EUR",
+        "balance": 32558891,
+        "pl": 4670701
+      }
+    ]
+  },
+  {
+    "account": "acc115",
+    "currency": "NOK",
+    "balance": 18594047,
+    "pl": 2443615,
+    "purchasingPower": 18488369,
+    "children": [
+      {
+        "currency": "USD",
+        "balance": 8832544,
+        "pl": 733679
+      },
+      {
+        "currency": "DKK",
+        "balance": 9761503,
+        "pl": 870785
+      }
+    ]
+  },
+  {
+    "account": "acc116",
+    "currency": "SEK",
+    "balance": 68360740,
+    "pl": 8737288,
+    "purchasingPower": 63548245,
+    "children": [
+      {
+        "currency": "JPY",
+        "balance": 23395880,
+        "pl": 2785460
+      },
+      {
+        "currency": "DKK",
+        "balance": 14927626,
+        "pl": 1360319
+      },
+      {
+        "currency": "DKK",
+        "balance": 30037234,
+        "pl": -4177665
+      }
+    ]
+  },
+  {
+    "account": "acc117",
+    "currency": "NOK",
+    "balance": 71210140,
+    "pl": 7770852,
+    "purchasingPower": 66743567,
+    "children": [
+      {
+        "currency": "CAD",
+        "balance": 5355105,
+        "pl": 357617
+      },
+      {
+        "currency": "JPY",
+        "balance": 65855035,
+        "pl": -9164806
+      }
+    ]
+  },
+  {
+    "account": "acc118",
+    "currency": "EUR",
+    "balance": 55733295,
+    "pl": -5333521,
+    "purchasingPower": 55740896,
+    "children": [
+      {
+        "currency": "NOK",
+        "balance": 3916060,
+        "pl": -384256
+      },
+      {
+        "currency": "CAD",
+        "balance": 6214825,
+        "pl": -438445
+      },
+      {
+        "currency": "GBP",
+        "balance": 10067836,
+        "pl": 896990
+      },
+      {
+        "currency": "CAD",
+        "balance": 35534574,
+        "pl": 1876679
+      }
+    ]
+  },
+  {
+    "account": "acc119",
+    "currency": "USD",
+    "balance": 63532709,
+    "pl": 4294018,
+    "purchasingPower": 68112554,
+    "children": [
+      {
+        "currency": "EUR",
+        "balance": 35537834,
+        "pl": -4802931
+      },
+      {
+        "currency": "CAD",
+        "balance": 27994875,
+        "pl": 2587645
+      }
+    ]
+  },
+  {
+    "account": "acc120",
+    "currency": "JPY",
+    "balance": 16722400,
+    "pl": 1100163,
+    "purchasingPower": 16936185,
+    "children": [
+      {
+        "currency": "USD",
+        "balance": 3104117,
+        "pl": -333030
+      },
+      {
+        "currency": "AUD",
+        "balance": 4179989,
+        "pl": 224113
+      },
+      {
+        "currency": "NOK",
+        "balance": 3623211,
+        "pl": -278227
+      },
+      {
+        "currency": "DKK",
+        "balance": 1595583,
+        "pl": 202634
+      },
+      {
+        "currency": "NOK",
+        "balance": 4219500,
+        "pl": -412768
+      }
+    ]
+  },
+  {
+    "account": "acc121",
+    "currency": "JPY",
+    "balance": 31478709,
+    "pl": 4233619,
+    "purchasingPower": 33629909,
+    "children": [
+      {
+        "currency": "CAD",
+        "balance": 16849626,
+        "pl": 1373335
+      },
+      {
+        "currency": "CHF",
+        "balance": 7457078,
+        "pl": 1026447
+      },
+      {
+        "currency": "CHF",
+        "balance": 4024233,
+        "pl": 451198
+      },
+      {
+        "currency": "CAD",
+        "balance": 3147772,
+        "pl": 452224
+      }
+    ]
+  },
+  {
+    "account": "acc122",
+    "currency": "AUD",
+    "balance": 28003932,
+    "pl": -1432716,
+    "purchasingPower": 29840944,
+    "children": [
+      {
+        "currency": "CHF",
+        "balance": 5081196,
+        "pl": 360180
+      },
+      {
+        "currency": "CHF",
+        "balance": 22922736,
+        "pl": -2156338
+      }
+    ]
+  },
+  {
+    "account": "acc123",
+    "currency": "DKK",
+    "balance": 22742875,
+    "pl": 1952200,
+    "purchasingPower": 24508917,
+    "children": [
+      {
+        "currency": "EUR",
+        "balance": 5742768,
+        "pl": 653046
+      },
+      {
+        "currency": "CHF",
+        "balance": 6916892,
+        "pl": 725986
+      },
+      {
+        "currency": "USD",
+        "balance": 5909430,
+        "pl": -545542
+      },
+      {
+        "currency": "EEK",
+        "balance": 278339,
+        "pl": 28782
+      },
+      {
+        "currency": "NOK",
+        "balance": 3895446,
+        "pl": -424589
+      }
+    ]
+  },
+  {
+    "account": "acc124",
+    "currency": "DKK",
+    "balance": 93733040,
+    "pl": 9226995,
+    "purchasingPower": 93543129,
+    "children": [
+      {
+        "currency": "CAD",
+        "balance": 8970518,
+        "pl": -833451
+      },
+      {
+        "currency": "USD",
+        "balance": 26574528,
+        "pl": 2227755
+      },
+      {
+        "currency": "CHF",
+        "balance": 32356267,
+        "pl": 3843056
+      },
+      {
+        "currency": "AUD",
+        "balance": 9731662,
+        "pl": -887594
+      },
+      {
+        "currency": "EEK",
+        "balance": 16100065,
+        "pl": 1346355
+      }
+    ]
+  },
+  {
+    "account": "acc125",
+    "currency": "EUR",
+    "balance": 74097994,
+    "pl": 7234462,
+    "purchasingPower": 77967445,
+    "children": [
+      {
+        "currency": "SEK",
+        "balance": 10470124,
+        "pl": 728489
+      },
+      {
+        "currency": "EEK",
+        "balance": 11512287,
+        "pl": 1550890
+      },
+      {
+        "currency": "SEK",
+        "balance": 52115583,
+        "pl": -5640693
+      }
+    ]
+  },
+  {
+    "account": "acc126",
+    "currency": "CAD",
+    "balance": 43753365,
+    "pl": 2223179,
+    "purchasingPower": 41358090,
+    "children": [
+      {
+        "currency": "NOK",
+        "balance": 18438697,
+        "pl": 1588383
+      },
+      {
+        "currency": "EEK",
+        "balance": 1239384,
+        "pl": 81947
+      },
+      {
+        "currency": "NOK",
+        "balance": 162984,
+        "pl": -21766
+      },
+      {
+        "currency": "CHF",
+        "balance": 7292309,
+        "pl": 1038722
+      },
+      {
+        "currency": "SEK",
+        "balance": 16619991,
+        "pl": 1953470
+      }
+    ]
+  },
+  {
+    "account": "acc127",
+    "currency": "NOK",
+    "balance": 64253052,
+    "pl": 9522308,
+    "purchasingPower": 62740319,
+    "children": [
+      {
+        "currency": "EUR",
+        "balance": 25037913,
+        "pl": 2714752
+      },
+      {
+        "currency": "DKK",
+        "balance": 13315887,
+        "pl": 1843605
+      },
+      {
+        "currency": "CAD",
+        "balance": 25899252,
+        "pl": -2736838
+      }
+    ]
+  },
+  {
+    "account": "acc128",
+    "currency": "CAD",
+    "balance": 5370614,
+    "pl": 302686,
+    "purchasingPower": 5084920,
+    "children": [
+      {
+        "currency": "AUD",
+        "balance": 202940,
+        "pl": 21320
+      },
+      {
+        "currency": "AUD",
+        "balance": 2182491,
+        "pl": 125593
+      },
+      {
+        "currency": "EUR",
+        "balance": 2985183,
+        "pl": -259883
+      }
+    ]
+  },
+  {
+    "account": "acc129",
+    "currency": "CHF",
+    "balance": 46193329,
+    "pl": 3271842,
+    "purchasingPower": 43926331,
+    "children": [
+      {
+        "currency": "DKK",
+        "balance": 6931792,
+        "pl": 441605
+      },
+      {
+        "currency": "JPY",
+        "balance": 17070626,
+        "pl": 993313
+      },
+      {
+        "currency": "EUR",
+        "balance": 22190911,
+        "pl": 1675710
+      }
+    ]
+  },
+  {
+    "account": "acc130",
+    "currency": "NOK",
+    "balance": 924095,
+    "pl": 137728,
+    "purchasingPower": 959849,
+    "children": [
+      {
+        "currency": "CHF",
+        "balance": 418761,
+        "pl": 48830
+      },
+      {
+        "currency": "CHF",
+        "balance": 47785,
+        "pl": 3100
+      },
+      {
+        "currency": "EEK",
+        "balance": 457549,
+        "pl": 54601
+      }
+    ]
+  },
+  {
+    "account": "acc131",
+    "currency": "EUR",
+    "balance": 29013268,
+    "pl": 2736753,
+    "purchasingPower": 28197451,
+    "children": [
+      {
+        "currency": "CHF",
+        "balance": 9845742,
+        "pl": 615505
+      },
+      {
+        "currency": "AUD",
+        "balance": 4781512,
+        "pl": -557551
+      },
+      {
+        "currency": "JPY",
+        "balance": 7157944,
+        "pl": 485468
+      },
+      {
+        "currency": "NOK",
+        "balance": 3047748,
+        "pl": 429140
+      },
+      {
+        "currency": "AUD",
+        "balance": 4180322,
+        "pl": 621843
+      }
+    ]
+  },
+  {
+    "account": "acc132",
+    "currency": "GBP",
+    "balance": 44318899,
+    "pl": 3103798,
+    "purchasingPower": 45305908,
+    "children": [
+      {
+        "currency": "EUR",
+        "balance": 8834436,
+        "pl": 456838
+      },
+      {
+        "currency": "DKK",
+        "balance": 3958787,
+        "pl": 200972
+      },
+      {
+        "currency": "SEK",
+        "balance": 31525676,
+        "pl": -1694465
+      }
+    ]
+  },
+  {
+    "account": "acc133",
+    "currency": "USD",
+    "balance": 85229508,
+    "pl": 6266856,
+    "purchasingPower": 81893947,
+    "children": [
+      {
+        "currency": "GBP",
+        "balance": 7137915,
+        "pl": -844059
+      },
+      {
+        "currency": "AUD",
+        "balance": 25627983,
+        "pl": 3426657
+      },
+      {
+        "currency": "CAD",
+        "balance": 17180607,
+        "pl": -1943287
+      },
+      {
+        "currency": "NOK",
+        "balance": 35283003,
+        "pl": 1913813
+      }
+    ]
+  },
+  {
+    "account": "acc134",
+    "currency": "EEK",
+    "balance": 24632126,
+    "pl": 3231113,
+    "purchasingPower": 22525314,
+    "children": [
+      {
+        "currency": "AUD",
+        "balance": 14180652,
+        "pl": 1616219
+      },
+      {
+        "currency": "NOK",
+        "balance": 4903031,
+        "pl": -583233
+      },
+      {
+        "currency": "GBP",
+        "balance": 1877751,
+        "pl": -103467
+      },
+      {
+        "currency": "AUD",
+        "balance": 1897938,
+        "pl": 133350
+      },
+      {
+        "currency": "NOK",
+        "balance": 1772754,
+        "pl": 128869
+      }
+    ]
+  },
+  {
+    "account": "acc135",
+    "currency": "DKK",
+    "balance": 7589265,
+    "pl": 1118976,
+    "purchasingPower": 8306594,
+    "children": [
+      {
+        "currency": "GBP",
+        "balance": 4166356,
+        "pl": 603428
+      },
+      {
+        "currency": "EUR",
+        "balance": 448685,
+        "pl": 30157
+      },
+      {
+        "currency": "EEK",
+        "balance": 1167435,
+        "pl": -88347
+      },
+      {
+        "currency": "EUR",
+        "balance": 615515,
+        "pl": 37806
+      },
+      {
+        "currency": "SEK",
+        "balance": 1191274,
+        "pl": 80276
+      }
+    ]
+  },
+  {
+    "account": "acc136",
+    "currency": "AUD",
+    "balance": 3319553,
+    "pl": 430624,
+    "purchasingPower": 3224525,
+    "children": [
+      {
+        "currency": "CHF",
+        "balance": 252437,
+        "pl": 34436
+      },
+      {
+        "currency": "NOK",
+        "balance": 936962,
+        "pl": 78443
+      },
+      {
+        "currency": "EEK",
+        "balance": 2130154,
+        "pl": 299069
+      }
+    ]
+  },
+  {
+    "account": "acc137",
+    "currency": "DKK",
+    "balance": 83754818,
+    "pl": 9076195,
+    "purchasingPower": 78526275,
+    "children": [
+      {
+        "currency": "NOK",
+        "balance": 47452663,
+        "pl": 7056233
+      },
+      {
+        "currency": "JPY",
+        "balance": 2337273,
+        "pl": -271944
+      },
+      {
+        "currency": "CAD",
+        "balance": 9244467,
+        "pl": 1318548
+      },
+      {
+        "currency": "GBP",
+        "balance": 24720415,
+        "pl": 1292378
+      }
+    ]
+  },
+  {
+    "account": "acc138",
+    "currency": "EEK",
+    "balance": 9616849,
+    "pl": -1429598,
+    "purchasingPower": 9341933,
+    "children": [
+      {
+        "currency": "GBP",
+        "balance": 1832774,
+        "pl": 246092
+      },
+      {
+        "currency": "GBP",
+        "balance": 4307721,
+        "pl": 590596
+      },
+      {
+        "currency": "USD",
+        "balance": 14540,
+        "pl": 1641
+      },
+      {
+        "currency": "JPY",
+        "balance": 3461814,
+        "pl": 400738
+      }
+    ]
+  },
+  {
+    "account": "acc139",
+    "currency": "GBP",
+    "balance": 76050775,
+    "pl": 10200298,
+    "purchasingPower": 76954857,
+    "children": [
+      {
+        "currency": "EEK",
+        "balance": 27403019,
+        "pl": 3893516
+      },
+      {
+        "currency": "JPY",
+        "balance": 6955676,
+        "pl": -486925
+      },
+      {
+        "currency": "USD",
+        "balance": 41692080,
+        "pl": -2484371
+      }
+    ]
+  },
+  {
+    "account": "acc140",
+    "currency": "AUD",
+    "balance": 72447020,
+    "pl": 4131048,
+    "purchasingPower": 70687085,
+    "children": [
+      {
+        "currency": "CHF",
+        "balance": 18160220,
+        "pl": 2719533
+      },
+      {
+        "currency": "NOK",
+        "balance": 14403962,
+        "pl": -1596943
+      },
+      {
+        "currency": "CAD",
+        "balance": 18870996,
+        "pl": -2803980
+      },
+      {
+        "currency": "DKK",
+        "balance": 8295364,
+        "pl": -940594
+      },
+      {
+        "currency": "JPY",
+        "balance": 12716478,
+        "pl": -1049433
+      }
+    ]
+  },
+  {
+    "account": "acc141",
+    "currency": "GBP",
+    "balance": 45159702,
+    "pl": 3836916,
+    "purchasingPower": 48587766,
+    "children": [
+      {
+        "currency": "JPY",
+        "balance": 13958701,
+        "pl": 977121
+      },
+      {
+        "currency": "CHF",
+        "balance": 9272403,
+        "pl": 735553
+      },
+      {
+        "currency": "AUD",
+        "balance": 6327047,
+        "pl": -758683
+      },
+      {
+        "currency": "AUD",
+        "balance": 15601551,
+        "pl": -1310108
+      }
+    ]
+  },
+  {
+    "account": "acc142",
+    "currency": "CHF",
+    "balance": 73896119,
+    "pl": 8716117,
+    "purchasingPower": 68707194,
+    "children": [
+      {
+        "currency": "DKK",
+        "balance": 38286274,
+        "pl": 4946393
+      },
+      {
+        "currency": "CAD",
+        "balance": 3815850,
+        "pl": -429265
+      },
+      {
+        "currency": "DKK",
+        "balance": 997596,
+        "pl": 95751
+      },
+      {
+        "currency": "GBP",
+        "balance": 30796399,
+        "pl": 3704867
+      }
+    ]
+  },
+  {
+    "account": "acc143",
+    "currency": "AUD",
+    "balance": 60112180,
+    "pl": 8556151,
+    "purchasingPower": 56828511,
+    "children": [
+      {
+        "currency": "GBP",
+        "balance": 34092720,
+        "pl": -2964490
+      },
+      {
+        "currency": "GBP",
+        "balance": 11867715,
+        "pl": 1159592
+      },
+      {
+        "currency": "NOK",
+        "balance": 2412876,
+        "pl": 155243
+      },
+      {
+        "currency": "USD",
+        "balance": 3260267,
+        "pl": 299940
+      },
+      {
+        "currency": "DKK",
+        "balance": 8478602,
+        "pl": 973167
+      }
+    ]
+  },
+  {
+    "account": "acc144",
+    "currency": "NOK",
+    "balance": 588729,
+    "pl": 44873,
+    "purchasingPower": 582150,
+    "children": [
+      {
+        "currency": "GBP",
+        "balance": 21105,
+        "pl": 2238
+      },
+      {
+        "currency": "EEK",
+        "balance": 567624,
+        "pl": 77277
+      }
+    ]
+  },
+  {
+    "account": "acc145",
+    "currency": "DKK",
+    "balance": 10168736,
+    "pl": 602180,
+    "purchasingPower": 9662354,
+    "children": [
+      {
+        "currency": "CHF",
+        "balance": 3769208,
+        "pl": 213664
+      },
+      {
+        "currency": "USD",
+        "balance": 3839333,
+        "pl": -194413
+      },
+      {
+        "currency": "GBP",
+        "balance": 1437637,
+        "pl": -91999
+      },
+      {
+        "currency": "CAD",
+        "balance": 309161,
+        "pl": -25708
+      },
+      {
+        "currency": "NOK",
+        "balance": 813397,
+        "pl": 90166
+      }
+    ]
+  },
+  {
+    "account": "acc146",
+    "currency": "EEK",
+    "balance": 63815616,
+    "pl": 3467190,
+    "purchasingPower": 65640052,
+    "children": [
+      {
+        "currency": "DKK",
+        "balance": 20949597,
+        "pl": 1740032
+      },
+      {
+        "currency": "DKK",
+        "balance": 20963950,
+        "pl": 1696523
+      },
+      {
+        "currency": "EUR",
+        "balance": 21902069,
+        "pl": 2691064
+      }
+    ]
+  },
+  {
+    "account": "acc147",
+    "currency": "DKK",
+    "balance": 42450401,
+    "pl": 3517508,
+    "purchasingPower": 44225844,
+    "children": [
+      {
+        "currency": "CAD",
+        "balance": 23597837,
+        "pl": -1487506
+      },
+      {
+        "currency": "JPY",
+        "balance": 18852564,
+        "pl": 2313261
+      }
+    ]
+  },
+  {
+    "account": "acc148",
+    "currency": "NOK",
+    "balance": 29557919,
+    "pl": 3712867,
+    "purchasingPower": 29919570,
+    "children": [
+      {
+        "currency": "EUR",
+        "balance": 17255756,
+        "pl": 2311075
+      },
+      {
+        "currency": "EUR",
+        "balance": 2932796,
+        "pl": -435481
+      },
+      {
+        "currency": "EEK",
+        "balance": 2980168,
+        "pl": 195603
+      },
+      {
+        "currency": "DKK",
+        "balance": 6389199,
+        "pl": 657448
+      }
+    ]
+  },
+  {
+    "account": "acc149",
+    "currency": "EUR",
+    "balance": 3570398,
+    "pl": 294206,
+    "purchasingPower": 3877206,
+    "children": [
+      {
+        "currency": "CAD",
+        "balance": 1755109,
+        "pl": 236853
+      },
+      {
+        "currency": "SEK",
+        "balance": 1815289,
+        "pl": 258579
+      }
+    ]
+  },
+  {
+    "account": "acc150",
+    "currency": "USD",
+    "balance": 52873575,
+    "pl": 3992150,
+    "purchasingPower": 54627762,
+    "children": [
+      {
+        "currency": "AUD",
+        "balance": 16588964,
+        "pl": 2415646
+      },
+      {
+        "currency": "SEK",
+        "balance": 5037325,
+        "pl": 560895
+      },
+      {
+        "currency": "DKK",
+        "balance": 13902303,
+        "pl": -1549560
+      },
+      {
+        "currency": "AUD",
+        "balance": 2799199,
+        "pl": 164781
+      },
+      {
+        "currency": "CHF",
+        "balance": 14545784,
+        "pl": 1868091
+      }
+    ]
+  },
+  {
+    "account": "acc151",
+    "currency": "USD",
+    "balance": 24732314,
+    "pl": -1241033,
+    "purchasingPower": 22403860,
+    "children": [
+      {
+        "currency": "CAD",
+        "balance": 6400091,
+        "pl": 742331
+      },
+      {
+        "currency": "CHF",
+        "balance": 6547894,
+        "pl": -946022
+      },
+      {
+        "currency": "GBP",
+        "balance": 3172920,
+        "pl": 318770
+      },
+      {
+        "currency": "EUR",
+        "balance": 1169129,
+        "pl": 63395
+      },
+      {
+        "currency": "EEK",
+        "balance": 7442280,
+        "pl": 946824
+      }
+    ]
+  },
+  {
+    "account": "acc152",
+    "currency": "DKK",
+    "balance": 90077743,
+    "pl": 7973250,
+    "purchasingPower": 86500110,
+    "children": [
+      {
+        "currency": "CAD",
+        "balance": 47556118,
+        "pl": -4552016
+      },
+      {
+        "currency": "JPY",
+        "balance": 2036863,
+        "pl": 280924
+      },
+      {
+        "currency": "EEK",
+        "balance": 15275615,
+        "pl": 1235118
+      },
+      {
+        "currency": "EEK",
+        "balance": 25209147,
+        "pl": 3695851
+      }
+    ]
+  },
+  {
+    "account": "acc153",
+    "currency": "AUD",
+    "balance": 62831246,
+    "pl": -6062566,
+    "purchasingPower": 56593329,
+    "children": [
+      {
+        "currency": "EEK",
+        "balance": 34778571,
+        "pl": -2041684
+      },
+      {
+        "currency": "EUR",
+        "balance": 6568085,
+        "pl": -657726
+      },
+      {
+        "currency": "DKK",
+        "balance": 21484590,
+        "pl": 2202241
+      }
+    ]
+  },
+  {
+    "account": "acc154",
+    "currency": "AUD",
+    "balance": 19756667,
+    "pl": 2600552,
+    "purchasingPower": 20353729,
+    "children": [
+      {
+        "currency": "DKK",
+        "balance": 3649520,
+        "pl": -498376
+      },
+      {
+        "currency": "GBP",
+        "balance": 5130247,
+        "pl": 736574
+      },
+      {
+        "currency": "JPY",
+        "balance": 10976900,
+        "pl": -696788
+      }
+    ]
+  },
+  {
+    "account": "acc155",
+    "currency": "JPY",
+    "balance": 96000123,
+    "pl": 11765656,
+    "purchasingPower": 99079987,
+    "children": [
+      {
+        "currency": "CAD",
+        "balance": 32925603,
+        "pl": 3698762
+      },
+      {
+        "currency": "USD",
+        "balance": 1016081,
+        "pl": 107701
+      },
+      {
+        "currency": "USD",
+        "balance": 1175227,
+        "pl": 114605
+      },
+      {
+        "currency": "EEK",
+        "balance": 15971817,
+        "pl": -2185519
+      },
+      {
+        "currency": "EEK",
+        "balance": 44911395,
+        "pl": -6187959
+      }
+    ]
+  },
+  {
+    "account": "acc156",
+    "currency": "AUD",
+    "balance": 79243729,
+    "pl": 5487109,
+    "purchasingPower": 84528708,
+    "children": [
+      {
+        "currency": "NOK",
+        "balance": 33916205,
+        "pl": -3477358
+      },
+      {
+        "currency": "GBP",
+        "balance": 4553053,
+        "pl": 433887
+      },
+      {
+        "currency": "NOK",
+        "balance": 10686839,
+        "pl": 690625
+      },
+      {
+        "currency": "GBP",
+        "balance": 5845481,
+        "pl": -711724
+      },
+      {
+        "currency": "JPY",
+        "balance": 24242151,
+        "pl": -2599594
+      }
+    ]
+  },
+  {
+    "account": "acc157",
+    "currency": "USD",
+    "balance": 38131047,
+    "pl": 2360488,
+    "purchasingPower": 34644096,
+    "children": [
+      {
+        "currency": "DKK",
+        "balance": 18526268,
+        "pl": -2371169
+      },
+      {
+        "currency": "JPY",
+        "balance": 19604779,
+        "pl": 1687903
+      }
+    ]
+  },
+  {
+    "account": "acc158",
+    "currency": "DKK",
+    "balance": 68908580,
+    "pl": -5403963,
+    "purchasingPower": 73180026,
+    "children": [
+      {
+        "currency": "CHF",
+        "balance": 25476200,
+        "pl": -3081834
+      },
+      {
+        "currency": "JPY",
+        "balance": 13481981,
+        "pl": 1426089
+      },
+      {
+        "currency": "EUR",
+        "balance": 15493842,
+        "pl": 1055171
+      },
+      {
+        "currency": "EEK",
+        "balance": 14456557,
+        "pl": 1109471
+      }
+    ]
+  }
+]

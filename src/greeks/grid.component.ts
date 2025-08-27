@@ -82,7 +82,7 @@ export class GridComponent {
 
     public rowModelType: RowModelType = "serverSide";
 
-    public cacheBlockSize = 10;
+    public cacheBlockSize = 50;
 
     public isServerSideGroup: IsServerSideGroup = (dataItem: DataRow) => {
         // indicate if node is a group
@@ -109,10 +109,13 @@ export class GridComponent {
         this.gridApi.refreshServerSide({ route: route, purge: true });
     }
 
+    public onDelete() {
+    }
+
     public onGridReady(params: GridReadyEvent) {
         this.gridApi = params.api;
         const datasource = new FakeServerSideDatasource();
-        
+
         datasource.rowsProvided.subscribe(() => {
             const cache = this.gridApi.getCacheBlockState();
             console.log("cache = ", cache);
@@ -132,8 +135,8 @@ export class GridComponent {
         });
 
         params.api!.setGridOption("serverSideDatasource", datasource);
-        
+
         // Start balance simulation
-        datasource.startBalanceSimulation();
+        // datasource.startBalanceSimulation();
     }
 }
