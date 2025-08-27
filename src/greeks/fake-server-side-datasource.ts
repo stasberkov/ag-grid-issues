@@ -1,7 +1,7 @@
 import { IServerSideDatasource, IServerSideGetRowsParams, IServerSideGetRowsRequest } from 'ag-grid-community';
-import { DataRow } from './data-row';
+import { AccountItem, DataRow } from './data-row';
 
-import accData from "./acc-data.json";
+import accDataInit from "./acc-data.json";
 import { Subject } from 'rxjs';
 
 export interface BalanceUpdate {
@@ -17,6 +17,8 @@ export class FakeServerSideDatasource implements IServerSideDatasource {
 
     private readonly balanceUpdatesSubject = new Subject<BalanceUpdate[]>();
     public readonly balanceUpdates = this.balanceUpdatesSubject.asObservable();
+
+    private accData: AccountItem[] = accDataInit;
 
     public getRows(params: IServerSideGetRowsParams) {
         console.log("getRows: request = ", params.request);
@@ -52,7 +54,7 @@ export class FakeServerSideDatasource implements IServerSideDatasource {
         let data: DataRow[];
 
         if (request.groupKeys.length == 0) {
-            data = accData.map(x => {
+            data = this.accData.map(x => {
                 const acc: DataRow = {
                     account: x.account,
                     balance: x.balance,
@@ -66,7 +68,7 @@ export class FakeServerSideDatasource implements IServerSideDatasource {
             // account is specified, need to find acc and return its children.
             const accKey = request.groupKeys[0];
 
-            const account = accData.find(x => x.account == accKey);
+            const account = this.accData.find(x => x.account == accKey);
             if (!account) {
                 return [];
             }
@@ -230,36 +232,6 @@ export class FakeServerSideDatasource implements IServerSideDatasource {
                 }
                 return 0;
             });
-        }
-    }
-
-    public startBalanceSimulation() {
-        setInterval(() => {
-            this.simulateBalanceChange();
-        }, 2000);
-    }
-
-    private simulateBalanceChange() {
-        const updates: BalanceUpdate[] = [];
-
-        for (let i = 1; i <= 58; i++) {
-            const accountId = `acc${i}`;
-
-            // Update top-level account balances (route with single account ID)
-            updates.push({
-                // route: [accountId],
-                update: [{
-                    account: accountId,
-                    balance: Math.max(0, Math.random() * 10000000),
-                    pl: (Math.random() - 0.5) * 10000,
-                    purchasingPower: Math.max(0, Math.random() * 1000000)
-                }]
-            });
-        }
-
-        if (updates.length > 0) {
-            this.balanceUpdatesSubject.next(updates);
-            console.log(`Generated ${updates.length} top-level balance updates for all accounts`);
         }
     }
 }
