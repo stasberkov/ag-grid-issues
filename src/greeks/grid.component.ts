@@ -116,7 +116,7 @@ export class GridComponent {
     }
 
     public onAdd() {
-        this.datasource.addAcc("acc140.1");
+        this.datasource.addAcc("acc6");
     }
 
     private readonly datasource = new FakeServerSideDatasource();

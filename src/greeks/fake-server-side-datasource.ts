@@ -102,10 +102,15 @@ export class FakeServerSideDatasource implements IServerSideDatasource {
     }
 
     public addAcc(id: string): void {
-        this.accData.push({ account: id, balance: 0, children: [], currency: "USD", pl: 0, purchasingPower: 0 });
+        // this.accData.push({ account: id, balance: 0, children: [], currency: "USD", pl: 0, purchasingPower: 0 });
+        const acc = this.accData.find(x => x.account == id);
+        if (!acc) { return; }
+        const child = { currency: "RUR", balance: 0, pl: 0, purchasingPower: 0 };
+        acc.children.push(child);
         this.balanceUpdatesSubject.next([{
-            addIndex: 140,
-            add: [{ account: id }],
+            addIndex: 2,
+            route: [id],
+            add: [child],
         }]);
     }
 
