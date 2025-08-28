@@ -82,7 +82,7 @@ export class GridComponent {
 
     public rowModelType: RowModelType = "serverSide";
 
-    public cacheBlockSize = 50;
+    public cacheBlockSize = 20;
 
     public isServerSideGroup: IsServerSideGroup = (dataItem: DataRow) => {
         // indicate if node is a group
@@ -110,23 +110,32 @@ export class GridComponent {
     }
 
     public onDelete() {
+        for (let i = 1; i < 14; i++) {
+            this.datasource.deleteAcc("acc" + i);
+        }
     }
+
+    public onAdd() {
+        this.datasource.addAcc("acc140.1");
+    }
+
+    private readonly datasource = new FakeServerSideDatasource();
 
     public onGridReady(params: GridReadyEvent) {
         this.gridApi = params.api;
-        const datasource = new FakeServerSideDatasource();
 
-        datasource.rowsProvided.subscribe(() => {
+        this.datasource.rowsProvided.subscribe(() => {
             const cache = this.gridApi.getCacheBlockState();
             console.log("cache = ", cache);
         });
 
         // Subscribe to balance updates and apply them to the grid
-        datasource.balanceUpdates.subscribe((updates: BalanceUpdate[]) => {
+        this.datasource.balanceUpdates.subscribe((updates: BalanceUpdate[]) => {
             updates.forEach(update => {
                 this.gridApi.applyServerSideTransaction({
                     route: update.route,
                     add: update.add,
+                    addIndex: update.addIndex,
                     update: update.update,
                     remove: update.remove
                 });
@@ -134,7 +143,7 @@ export class GridComponent {
             console.log(`Applied balance updates to grid`, updates);
         });
 
-        params.api!.setGridOption("serverSideDatasource", datasource);
+        params.api!.setGridOption("serverSideDatasource", this.datasource);
 
         // Start balance simulation
         // datasource.startBalanceSimulation();

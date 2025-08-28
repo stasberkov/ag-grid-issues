@@ -5,6 +5,7 @@ import accDataInit from "./acc-data.json";
 import { Subject } from 'rxjs';
 
 export interface BalanceUpdate {
+    addIndex?: number;
     route?: string[];
     add?: Partial<DataRow>[];
     update?: Partial<DataRow>[];
@@ -36,7 +37,7 @@ export class FakeServerSideDatasource implements IServerSideDatasource {
         setTimeout(() => {
             params.success(result);
             this.rowsProvidedSubject.next();
-        }, 500);
+        }, 100);
     }
 
     // Adjust sortModel: replace "ag-Grid-AutoColumn" with "account"
@@ -91,6 +92,21 @@ export class FakeServerSideDatasource implements IServerSideDatasource {
         }
 
         return data;
+    }
+
+    public deleteAcc(id: string): void {
+        this.accData = this.accData.filter(x => x.account != id);
+        this.balanceUpdatesSubject.next([{
+            remove: [{ account: id }],
+        }]);
+    }
+
+    public addAcc(id: string): void {
+        this.accData.push({ account: id, balance: 0, children: [], currency: "USD", pl: 0, purchasingPower: 0 });
+        this.balanceUpdatesSubject.next([{
+            addIndex: 140,
+            add: [{ account: id }],
+        }]);
     }
 
     private filterResult(request: IServerSideGetRowsRequest, data: DataRow[]): DataRow[] {
