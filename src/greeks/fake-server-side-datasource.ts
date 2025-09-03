@@ -37,7 +37,7 @@ export class FakeServerSideDatasource implements IServerSideDatasource {
         setTimeout(() => {
             params.success(result);
             this.rowsProvidedSubject.next();
-        }, 100);
+        }, 150);
     }
 
     // Adjust sortModel: replace "ag-Grid-AutoColumn" with "account"
@@ -58,7 +58,7 @@ export class FakeServerSideDatasource implements IServerSideDatasource {
             data = this.accData.map(x => {
                 const acc: DataRow = {
                     account: x.account,
-                    balance: x.balance,
+                    balance: x.balance + Math.random() * 1000,
                     currency: x.currency,
                     pl: x.pl,
                     purchasingPower: x.purchasingPower,
@@ -77,7 +77,7 @@ export class FakeServerSideDatasource implements IServerSideDatasource {
             data = account.children.map(x => {
                 const res: DataRow = {
                     currency: x.currency,
-                    balance: x.balance,
+                    balance: x.balance + Math.random() * 1000,
                     pl: x.pl,
                 };
                 return res;

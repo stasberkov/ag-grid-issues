@@ -13,6 +13,7 @@ import {
     RowModelType,
     GridApi,
     TextFilterModule,
+    ScrollApiModule,
     NumberFilterModule,
     GetRowIdFunc
 } from 'ag-grid-community';
@@ -22,6 +23,7 @@ import {
     ContextMenuModule,
     ServerSideRowModelApiModule,
     ServerSideRowModelModule,
+    RowApiModule,
     TreeDataModule,
 } from 'ag-grid-enterprise';
 import { FormsModule } from '@angular/forms';
@@ -34,6 +36,8 @@ ModuleRegistry.registerModules([
     ColumnsToolPanelModule,
     TreeDataModule,
     ColumnMenuModule,
+    ScrollApiModule,
+    RowApiModule,
     ContextMenuModule,
     ServerSideRowModelModule,
     ServerSideRowModelApiModule,
@@ -105,10 +109,6 @@ export class GridComponent {
         return `${parentRoute}-${params.data.currency}`;
     };
 
-    public refreshCache(route: string[]) {
-        this.gridApi.refreshServerSide({ route: route, purge: true });
-    }
-
     public onDelete() {
         for (let i = 1; i < 14; i++) {
             this.datasource.deleteAcc("acc" + i);
@@ -117,6 +117,12 @@ export class GridComponent {
 
     public onAdd() {
         this.datasource.addAcc("acc6");
+    }
+
+    public onRefresh() {
+        this.gridApi.refreshServerSide();
+        this.gridApi.refreshServerSide({ route: ["acc10"] })
+        console.log("Refresh");
     }
 
     private readonly datasource = new FakeServerSideDatasource();
