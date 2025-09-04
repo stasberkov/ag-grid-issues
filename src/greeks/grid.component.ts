@@ -109,8 +109,15 @@ export class GridComponent {
         return `${parentRoute}-${params.data.currency}`;
     };
 
+    public onGoToEnd() {
+        const rowCount = this.gridApi.getDisplayedRowCount();
+        if (rowCount > 0) {
+            this.gridApi.ensureIndexVisible(rowCount - 1, 'bottom');
+        }
+    }
+
     public onDelete() {
-        for (let i = 1; i < 14; i++) {
+        for (let i = 1; i <= 10; i++) {
             this.datasource.deleteAcc("acc" + i);
         }
     }
