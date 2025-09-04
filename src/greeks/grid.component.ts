@@ -1,4 +1,4 @@
-import { ChangeDetectionStrategy, Component } from '@angular/core';
+import { ChangeDetectionStrategy, Component, signal } from '@angular/core';
 import { AgGridAngular } from "ag-grid-angular";
 
 import {
@@ -67,6 +67,8 @@ export class GridComponent {
         { field: "pl", sortable: true, filter: "agNumberColumnFilter" },
     ];
 
+    public readonly cacheBlockSize = signal(20);
+
     private gridApi!: GridApi;
 
     public defaultColDef: ColDef<DataRow> = {
@@ -85,8 +87,6 @@ export class GridComponent {
     };
 
     public rowModelType: RowModelType = "serverSide";
-
-    public cacheBlockSize = 20;
 
     public isServerSideGroup: IsServerSideGroup = (dataItem: DataRow) => {
         // indicate if node is a group
@@ -110,19 +110,27 @@ export class GridComponent {
     };
 
     public onDelete() {
-        for (let i = 1; i < 14; i++) {
+        for (let i = 1; i < 6; i++) {
             this.datasource.deleteAcc("acc" + i);
         }
     }
 
     public onAdd() {
-        this.datasource.addAcc("acc6");
+        this.datasource.addAcc("acc140.1");
     }
 
     public onRefresh() {
         this.gridApi.refreshServerSide();
         this.gridApi.refreshServerSide({ route: ["acc10"] })
         console.log("Refresh");
+    }
+
+    public setSize200() {
+        this.cacheBlockSize.set(200);
+    }
+
+    public setSize20() {
+        this.cacheBlockSize.set(20);
     }
 
     private readonly datasource = new FakeServerSideDatasource();
