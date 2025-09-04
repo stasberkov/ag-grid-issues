@@ -2350,16 +2350,6 @@
             },
             {
                 "currency": "SEK",
-                "balance": 1256092,
-                "pl": 174817
-            },
-            {
-                "currency": "SEK",
-                "balance": 587662,
-                "pl": 50413
-            },
-            {
-                "currency": "SEK",
                 "balance": 1206486,
                 "pl": 144533
             }
@@ -2461,11 +2451,6 @@
             },
             {
                 "currency": "USD",
-                "balance": 16487434,
-                "pl": 2423519
-            },
-            {
-                "currency": "USD",
                 "balance": 9825069,
                 "pl": -864825
             },
@@ -2556,19 +2541,9 @@
         "purchasingPower": 5056170,
         "children": [
             {
-                "currency": "DKK",
-                "balance": 1644203,
-                "pl": 208305
-            },
-            {
                 "currency": "CHF",
                 "balance": 671059,
                 "pl": -39547
-            },
-            {
-                "currency": "DKK",
-                "balance": 1322091,
-                "pl": 141439
             },
             {
                 "currency": "NOK",
@@ -2589,11 +2564,6 @@
         "pl": 3543691,
         "purchasingPower": 44609743,
         "children": [
-            {
-                "currency": "CAD",
-                "balance": 10732013,
-                "pl": 1511948
-            },
             {
                 "currency": "AUD",
                 "balance": 19472109,
@@ -2619,11 +2589,6 @@
         "purchasingPower": 21957974,
         "children": [
             {
-                "currency": "DKK",
-                "balance": 842155,
-                "pl": -46897
-            },
-            {
                 "currency": "EEK",
                 "balance": 8311351,
                 "pl": -619803
@@ -2647,11 +2612,6 @@
         "pl": 2173346,
         "purchasingPower": 25292504,
         "children": [
-            {
-                "currency": "EEK",
-                "balance": 3179322,
-                "pl": 397733
-            },
             {
                 "currency": "EEK",
                 "balance": 9918311,
@@ -2685,11 +2645,6 @@
                 "currency": "CHF",
                 "balance": 795990,
                 "pl": 91450
-            },
-            {
-                "currency": "SEK",
-                "balance": 5047017,
-                "pl": 547219
             },
             {
                 "currency": "JPY",
@@ -2985,16 +2940,6 @@
         "purchasingPower": 67947212,
         "children": [
             {
-                "currency": "SEK",
-                "balance": 17146495,
-                "pl": -1530347
-            },
-            {
-                "currency": "SEK",
-                "balance": 7266144,
-                "pl": 887206
-            },
-            {
                 "currency": "AUD",
                 "balance": 26001093,
                 "pl": -2692105
@@ -3063,11 +3008,6 @@
             },
             {
                 "currency": "DKK",
-                "balance": 14927626,
-                "pl": 1360319
-            },
-            {
-                "currency": "DKK",
                 "balance": 30037234,
                 "pl": -4177665
             }
@@ -3103,11 +3043,6 @@
                 "currency": "NOK",
                 "balance": 3916060,
                 "pl": -384256
-            },
-            {
-                "currency": "CAD",
-                "balance": 6214825,
-                "pl": -438445
             },
             {
                 "currency": "GBP",
@@ -3158,11 +3093,6 @@
                 "pl": 224113
             },
             {
-                "currency": "NOK",
-                "balance": 3623211,
-                "pl": -278227
-            },
-            {
                 "currency": "DKK",
                 "balance": 1595583,
                 "pl": 202634
@@ -3182,16 +3112,6 @@
         "purchasingPower": 33629909,
         "children": [
             {
-                "currency": "CAD",
-                "balance": 16849626,
-                "pl": 1373335
-            },
-            {
-                "currency": "CHF",
-                "balance": 7457078,
-                "pl": 1026447
-            },
-            {
                 "currency": "CHF",
                 "balance": 4024233,
                 "pl": 451198
@@ -3210,11 +3130,6 @@
         "pl": -1432716,
         "purchasingPower": 29840944,
         "children": [
-            {
-                "currency": "CHF",
-                "balance": 5081196,
-                "pl": 360180
-            },
             {
                 "currency": "CHF",
                 "balance": 22922736,
@@ -3298,11 +3213,6 @@
         "purchasingPower": 77967445,
         "children": [
             {
-                "currency": "SEK",
-                "balance": 10470124,
-                "pl": 728489
-            },
-            {
                 "currency": "EEK",
                 "balance": 11512287,
                 "pl": 1550890
@@ -3321,11 +3231,6 @@
         "pl": 2223179,
         "purchasingPower": 41358090,
         "children": [
-            {
-                "currency": "NOK",
-                "balance": 18438697,
-                "pl": 1588383
-            },
             {
                 "currency": "EEK",
                 "balance": 1239384,
@@ -3381,11 +3286,6 @@
         "children": [
             {
                 "currency": "AUD",
-                "balance": 202940,
-                "pl": 21320
-            },
-            {
-                "currency": "AUD",
                 "balance": 2182491,
                 "pl": 125593
             },
@@ -3427,11 +3327,6 @@
         "pl": 137728,
         "purchasingPower": 959849,
         "children": [
-            {
-                "currency": "CHF",
-                "balance": 418761,
-                "pl": 48830
-            },
             {
                 "currency": "CHF",
                 "balance": 47785,
@@ -3534,16 +3429,6 @@
         "purchasingPower": 22525314,
         "children": [
             {
-                "currency": "AUD",
-                "balance": 14180652,
-                "pl": 1616219
-            },
-            {
-                "currency": "NOK",
-                "balance": 4903031,
-                "pl": -583233
-            },
-            {
                 "currency": "GBP",
                 "balance": 1877751,
                 "pl": -103467
@@ -3571,11 +3456,6 @@
                 "currency": "GBP",
                 "balance": 4166356,
                 "pl": 603428
-            },
-            {
-                "currency": "EUR",
-                "balance": 448685,
-                "pl": 30157
             },
             {
                 "currency": "EEK",
@@ -3654,11 +3534,6 @@
         "pl": -1429598,
         "purchasingPower": 9341933,
         "children": [
-            {
-                "currency": "GBP",
-                "balance": 1832774,
-                "pl": 246092
-            },
             {
                 "currency": "GBP",
                 "balance": 4307721,
@@ -3753,11 +3628,6 @@
             },
             {
                 "currency": "AUD",
-                "balance": 6327047,
-                "pl": -758683
-            },
-            {
-                "currency": "AUD",
                 "balance": 15601551,
                 "pl": -1310108
             }
@@ -3770,11 +3640,6 @@
         "pl": 8716117,
         "purchasingPower": 68707194,
         "children": [
-            {
-                "currency": "DKK",
-                "balance": 38286274,
-                "pl": 4946393
-            },
             {
                 "currency": "CAD",
                 "balance": 3815850,
@@ -3799,11 +3664,6 @@
         "pl": 8556151,
         "purchasingPower": 56828511,
         "children": [
-            {
-                "currency": "GBP",
-                "balance": 34092720,
-                "pl": -2964490
-            },
             {
                 "currency": "GBP",
                 "balance": 11867715,
@@ -3888,11 +3748,6 @@
         "children": [
             {
                 "currency": "DKK",
-                "balance": 20949597,
-                "pl": 1740032
-            },
-            {
-                "currency": "DKK",
                 "balance": 20963950,
                 "pl": 1696523
             },
@@ -3929,11 +3784,6 @@
         "pl": 3712867,
         "purchasingPower": 29919570,
         "children": [
-            {
-                "currency": "EUR",
-                "balance": 17255756,
-                "pl": 2311075
-            },
             {
                 "currency": "EUR",
                 "balance": 2932796,
@@ -3993,11 +3843,6 @@
                 "pl": -1549560
             },
             {
-                "currency": "AUD",
-                "balance": 2799199,
-                "pl": 164781
-            },
-            {
                 "currency": "CHF",
                 "balance": 14545784,
                 "pl": 1868091
@@ -4054,11 +3899,6 @@
                 "currency": "JPY",
                 "balance": 2036863,
                 "pl": 280924
-            },
-            {
-                "currency": "EEK",
-                "balance": 15275615,
-                "pl": 1235118
             },
             {
                 "currency": "EEK",
@@ -4129,18 +3969,8 @@
             },
             {
                 "currency": "USD",
-                "balance": 1016081,
-                "pl": 107701
-            },
-            {
-                "currency": "USD",
                 "balance": 1175227,
                 "pl": 114605
-            },
-            {
-                "currency": "EEK",
-                "balance": 15971817,
-                "pl": -2185519
             },
             {
                 "currency": "EEK",
@@ -4156,11 +3986,6 @@
         "pl": 5487109,
         "purchasingPower": 84528708,
         "children": [
-            {
-                "currency": "NOK",
-                "balance": 33916205,
-                "pl": -3477358
-            },
             {
                 "currency": "GBP",
                 "balance": 4553053,
